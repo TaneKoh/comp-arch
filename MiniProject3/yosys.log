@@ -1,0 +1,2646 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.57+7 (git sha1 012ddc2f1, x86_64-w64-mingw32-g++ 13.2.1 -O3)
+
+-- Parsing `src/top.sv' using frontend ` -sv' --
+
+1. Executing Verilog-2005 frontend: src/top.sv
+Parsing SystemVerilog input from `src/top.sv' to AST representation.
+Storing AST representation for module `$abstract\top'.
+Successfully finished Verilog frontend.
+
+-- Parsing `src/game_controller.sv' using frontend ` -sv' --
+
+2. Executing Verilog-2005 frontend: src/game_controller.sv
+Parsing SystemVerilog input from `src/game_controller.sv' to AST representation.
+Storing AST representation for module `$abstract\game_controller'.
+Successfully finished Verilog frontend.
+
+-- Parsing `src/game_processor.sv' using frontend ` -sv' --
+
+3. Executing Verilog-2005 frontend: src/game_processor.sv
+Parsing SystemVerilog input from `src/game_processor.sv' to AST representation.
+Storing AST representation for module `$abstract\game_processor'.
+Successfully finished Verilog frontend.
+
+-- Parsing `src/memory.sv' using frontend ` -sv' --
+
+4. Executing Verilog-2005 frontend: src/memory.sv
+Parsing SystemVerilog input from `src/memory.sv' to AST representation.
+Storing AST representation for module `$abstract\memory'.
+Successfully finished Verilog frontend.
+
+-- Parsing `src/display_controller.sv' using frontend ` -sv' --
+
+5. Executing Verilog-2005 frontend: src/display_controller.sv
+Parsing SystemVerilog input from `src/display_controller.sv' to AST representation.
+Storing AST representation for module `$abstract\display_controller'.
+Successfully finished Verilog frontend.
+
+-- Parsing `src/ws2812b.sv' using frontend ` -sv' --
+
+6. Executing Verilog-2005 frontend: src/ws2812b.sv
+Parsing SystemVerilog input from `src/ws2812b.sv' to AST representation.
+Storing AST representation for module `$abstract\ws2812b'.
+Successfully finished Verilog frontend.
+
+-- Running command `synth_ice40 -top top -json top.json' --
+
+7. Executing SYNTH_ICE40 pass.
+
+7.1. Executing Verilog-2005 frontend: C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/cells_sim.v
+Parsing Verilog input from `C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/cells_sim.v' to AST representation.
+Generating RTLIL representation for module `\SB_IO'.
+Generating RTLIL representation for module `\SB_GB_IO'.
+Generating RTLIL representation for module `\SB_GB'.
+Generating RTLIL representation for module `\SB_LUT4'.
+Generating RTLIL representation for module `\SB_CARRY'.
+Generating RTLIL representation for module `\SB_DFF'.
+Generating RTLIL representation for module `\SB_DFFE'.
+Generating RTLIL representation for module `\SB_DFFSR'.
+Generating RTLIL representation for module `\SB_DFFR'.
+Generating RTLIL representation for module `\SB_DFFSS'.
+Generating RTLIL representation for module `\SB_DFFS'.
+Generating RTLIL representation for module `\SB_DFFESR'.
+Generating RTLIL representation for module `\SB_DFFER'.
+Generating RTLIL representation for module `\SB_DFFESS'.
+Generating RTLIL representation for module `\SB_DFFES'.
+Generating RTLIL representation for module `\SB_DFFN'.
+Generating RTLIL representation for module `\SB_DFFNE'.
+Generating RTLIL representation for module `\SB_DFFNSR'.
+Generating RTLIL representation for module `\SB_DFFNR'.
+Generating RTLIL representation for module `\SB_DFFNSS'.
+Generating RTLIL representation for module `\SB_DFFNS'.
+Generating RTLIL representation for module `\SB_DFFNESR'.
+Generating RTLIL representation for module `\SB_DFFNER'.
+Generating RTLIL representation for module `\SB_DFFNESS'.
+Generating RTLIL representation for module `\SB_DFFNES'.
+Generating RTLIL representation for module `\SB_RAM40_4K'.
+Generating RTLIL representation for module `\SB_RAM40_4KNR'.
+Generating RTLIL representation for module `\SB_RAM40_4KNW'.
+Generating RTLIL representation for module `\SB_RAM40_4KNRNW'.
+Generating RTLIL representation for module `\ICESTORM_LC'.
+Generating RTLIL representation for module `\SB_PLL40_CORE'.
+Generating RTLIL representation for module `\SB_PLL40_PAD'.
+Generating RTLIL representation for module `\SB_PLL40_2_PAD'.
+Generating RTLIL representation for module `\SB_PLL40_2F_CORE'.
+Generating RTLIL representation for module `\SB_PLL40_2F_PAD'.
+Generating RTLIL representation for module `\SB_WARMBOOT'.
+Generating RTLIL representation for module `\SB_SPRAM256KA'.
+Generating RTLIL representation for module `\SB_HFOSC'.
+Generating RTLIL representation for module `\SB_LFOSC'.
+Generating RTLIL representation for module `\SB_RGBA_DRV'.
+Generating RTLIL representation for module `\SB_LED_DRV_CUR'.
+Generating RTLIL representation for module `\SB_RGB_DRV'.
+Generating RTLIL representation for module `\SB_I2C'.
+Generating RTLIL representation for module `\SB_SPI'.
+Generating RTLIL representation for module `\SB_LEDDA_IP'.
+Generating RTLIL representation for module `\SB_FILTER_50NS'.
+Generating RTLIL representation for module `\SB_IO_I3C'.
+Generating RTLIL representation for module `\SB_IO_OD'.
+Generating RTLIL representation for module `\SB_MAC16'.
+Generating RTLIL representation for module `\ICESTORM_RAM'.
+Successfully finished Verilog frontend.
+
+7.2. Executing HIERARCHY pass (managing design hierarchy).
+
+7.3. Executing AST frontend in derive mode using pre-parsed AST for module `\top'.
+Generating RTLIL representation for module `\top'.
+
+7.3.1. Analyzing design hierarchy..
+Top module:  \top
+
+7.3.2. Executing AST frontend in derive mode using pre-parsed AST for module `\ws2812b'.
+Generating RTLIL representation for module `\ws2812b'.
+
+7.3.3. Executing AST frontend in derive mode using pre-parsed AST for module `\display_controller'.
+Generating RTLIL representation for module `\display_controller'.
+
+7.3.4. Executing AST frontend in derive mode using pre-parsed AST for module `\game_controller'.
+Generating RTLIL representation for module `\game_controller'.
+Parameter \INIT_FILE = 80'01110100011001010111001101110100010111110110011100101110011101000111100001110100
+
+7.3.5. Executing AST frontend in derive mode using pre-parsed AST for module `\memory'.
+Parameter \INIT_FILE = 80'01110100011001010111001101110100010111110110011100101110011101000111100001110100
+Generating RTLIL representation for module `$paramod$1901fc7abacd370eb9714ede36688d677700ccd8\memory'.
+
+7.3.6. Analyzing design hierarchy..
+Top module:  \top
+Used module:     \ws2812b
+Used module:     \display_controller
+Used module:     \game_controller
+Used module:     $paramod$1901fc7abacd370eb9714ede36688d677700ccd8\memory
+
+7.3.7. Executing AST frontend in derive mode using pre-parsed AST for module `\game_processor'.
+Generating RTLIL representation for module `\game_processor'.
+
+7.3.8. Analyzing design hierarchy..
+Top module:  \top
+Used module:     \ws2812b
+Used module:     \display_controller
+Used module:     \game_controller
+Used module:         \game_processor
+Used module:     $paramod$1901fc7abacd370eb9714ede36688d677700ccd8\memory
+
+7.3.9. Analyzing design hierarchy..
+Top module:  \top
+Used module:     \ws2812b
+Used module:     \display_controller
+Used module:     \game_controller
+Used module:         \game_processor
+Used module:     $paramod$1901fc7abacd370eb9714ede36688d677700ccd8\memory
+Removing unused module `$abstract\ws2812b'.
+Removing unused module `$abstract\display_controller'.
+Removing unused module `$abstract\memory'.
+Removing unused module `$abstract\game_processor'.
+Removing unused module `$abstract\game_controller'.
+Removing unused module `$abstract\top'.
+Removed 6 unused modules.
+
+7.4. Executing PROC pass (convert processes to netlists).
+
+7.4.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `$paramod$1901fc7abacd370eb9714ede36688d677700ccd8\memory.$proc$src/memory.sv:20$500'.
+Cleaned up 0 empty switches.
+
+7.4.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$src/game_processor.sv:114$664 in module game_processor.
+Marked 5 switch rules as full_case in process $proc$src/game_processor.sv:80$587 in module game_processor.
+Marked 1 switch rules as full_case in process $proc$src/game_processor.sv:70$522 in module game_processor.
+Removed 1 dead cases from process $proc$src/game_processor.sv:35$515 in module game_processor.
+Marked 4 switch rules as full_case in process $proc$src/game_processor.sv:35$515 in module game_processor.
+Marked 1 switch rules as full_case in process $proc$src/memory.sv:24$491 in module $paramod$1901fc7abacd370eb9714ede36688d677700ccd8\memory.
+Marked 1 switch rules as full_case in process $proc$src/game_controller.sv:112$476 in module game_controller.
+Marked 1 switch rules as full_case in process $proc$src/game_controller.sv:88$462 in module game_controller.
+Marked 1 switch rules as full_case in process $proc$src/game_controller.sv:76$454 in module game_controller.
+Removed 1 dead cases from process $proc$src/game_controller.sv:44$450 in module game_controller.
+Marked 4 switch rules as full_case in process $proc$src/game_controller.sv:44$450 in module game_controller.
+Marked 1 switch rules as full_case in process $proc$src/display_controller.sv:96$433 in module display_controller.
+Marked 1 switch rules as full_case in process $proc$src/display_controller.sv:87$430 in module display_controller.
+Marked 2 switch rules as full_case in process $proc$src/display_controller.sv:66$423 in module display_controller.
+Marked 3 switch rules as full_case in process $proc$src/display_controller.sv:45$420 in module display_controller.
+Marked 2 switch rules as full_case in process $proc$src/ws2812b.sv:43$405 in module ws2812b.
+Removed 1 dead cases from process $proc$src/ws2812b.sv:21$400 in module ws2812b.
+Marked 2 switch rules as full_case in process $proc$src/ws2812b.sv:21$400 in module ws2812b.
+Marked 1 switch rules as full_case in process $proc$src/top.sv:253$396 in module top.
+Marked 2 switch rules as full_case in process $proc$src/top.sv:242$389 in module top.
+Removed a total of 3 dead cases.
+
+7.4.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 2 redundant assignments.
+Promoted 68 assignments to connections.
+
+7.4.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\game_processor.$proc$src/game_processor.sv:33$676'.
+  Set init value: \total = 5'00000
+Found init rule in `\game_processor.$proc$src/game_processor.sv:32$675'.
+  Set init value: \j = 3'000
+Found init rule in `\game_processor.$proc$src/game_processor.sv:31$674'.
+  Set init value: \i = 3'000
+Found init rule in `\game_processor.$proc$src/game_processor.sv:27$673'.
+  Set init value: \address = 3'000
+Found init rule in `\game_processor.$proc$src/game_processor.sv:22$672'.
+  Set init value: \state = 2'11
+Found init rule in `\game_controller.$proc$src/game_controller.sv:71$489'.
+  Set init value: \j = 3'000
+Found init rule in `\game_controller.$proc$src/game_controller.sv:70$488'.
+  Set init value: \i = 3'000
+Found init rule in `\game_controller.$proc$src/game_controller.sv:25$487'.
+  Set init value: \memory_address = 6'000000
+Found init rule in `\game_controller.$proc$src/game_controller.sv:22$486'.
+  Set init value: \state = 2'11
+Found init rule in `\display_controller.$proc$src/display_controller.sv:31$442'.
+  Set init value: \idle_counter = 25'0000000000000000000000000
+Found init rule in `\display_controller.$proc$src/display_controller.sv:30$441'.
+  Set init value: \transmit_counter = 9'000000000
+Found init rule in `\display_controller.$proc$src/display_controller.sv:29$440'.
+  Set init value: \pixel_counter = 6'000000
+Found init rule in `\display_controller.$proc$src/display_controller.sv:26$439'.
+  Set init value: \transmit_phase = 3'001
+Found init rule in `\display_controller.$proc$src/display_controller.sv:14$438'.
+  Set init value: \state = 2'00
+Found init rule in `\ws2812b.$proc$src/ws2812b.sv:19$415'.
+  Set init value: \bit_being_sent = 1'0
+Found init rule in `\ws2812b.$proc$src/ws2812b.sv:18$414'.
+  Set init value: \cycle_count = 4'0000
+Found init rule in `\ws2812b.$proc$src/ws2812b.sv:17$413'.
+  Set init value: \state = 1'0
+Found init rule in `\top.$proc$src/top.sv:210$399'.
+  Set init value: \prev_game_done = 1'1
+Found init rule in `\top.$proc$src/top.sv:209$398'.
+  Set init value: \color_state = 3'000
+Found init rule in `\top.$proc$src/top.sv:177$397'.
+  Set init value: \shift_reg = 24'000000000000000000000000
+
+7.4.5. Executing PROC_ARST pass (detect async resets in processes).
+
+7.4.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~44 debug messages>
+
+7.4.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\game_processor.$proc$src/game_processor.sv:33$676'.
+Creating decoders for process `\game_processor.$proc$src/game_processor.sv:32$675'.
+Creating decoders for process `\game_processor.$proc$src/game_processor.sv:31$674'.
+Creating decoders for process `\game_processor.$proc$src/game_processor.sv:27$673'.
+Creating decoders for process `\game_processor.$proc$src/game_processor.sv:22$672'.
+Creating decoders for process `\game_processor.$proc$src/game_processor.sv:114$664'.
+     1/3: $1$memwr$\game_state$src/game_processor.sv:116$514_EN[7:0]$671
+     2/3: $1$memwr$\game_state$src/game_processor.sv:116$514_DATA[7:0]$670
+     3/3: $1$memwr$\game_state$src/game_processor.sv:116$514_ADDR[2:0]$669
+Creating decoders for process `\game_processor.$proc$src/game_processor.sv:106$658'.
+     1/1: $0\address[2:0]
+Creating decoders for process `\game_processor.$proc$src/game_processor.sv:80$587'.
+     1/39: $3$memwr$\next_game_state$src/game_processor.sv:96$512_EN[7:0]$648
+     2/39: $3$memwr$\next_game_state$src/game_processor.sv:96$512_DATA[7:0]$647
+     3/39: $3$memwr$\next_game_state$src/game_processor.sv:96$512_ADDR[2:0]$646
+     4/39: $3$memwr$\next_game_state$src/game_processor.sv:98$513_EN[7:0]$651
+     5/39: $3$memwr$\next_game_state$src/game_processor.sv:98$513_DATA[7:0]$650
+     6/39: $3$memwr$\next_game_state$src/game_processor.sv:98$513_ADDR[2:0]$649
+     7/39: $3$memwr$\next_game_state$src/game_processor.sv:91$510_EN[7:0]$637
+     8/39: $3$memwr$\next_game_state$src/game_processor.sv:91$510_DATA[7:0]$636
+     9/39: $3$memwr$\next_game_state$src/game_processor.sv:91$510_ADDR[2:0]$635
+    10/39: $3$memwr$\next_game_state$src/game_processor.sv:93$511_EN[7:0]$640
+    11/39: $3$memwr$\next_game_state$src/game_processor.sv:93$511_DATA[7:0]$639
+    12/39: $3$memwr$\next_game_state$src/game_processor.sv:93$511_ADDR[2:0]$638
+    13/39: $2$memwr$\next_game_state$src/game_processor.sv:93$511_EN[7:0]$625
+    14/39: $2$memwr$\next_game_state$src/game_processor.sv:93$511_DATA[7:0]$624
+    15/39: $2$memwr$\next_game_state$src/game_processor.sv:93$511_ADDR[2:0]$623
+    16/39: $2$memwr$\next_game_state$src/game_processor.sv:91$510_EN[7:0]$622
+    17/39: $2$memwr$\next_game_state$src/game_processor.sv:91$510_DATA[7:0]$621
+    18/39: $2$memwr$\next_game_state$src/game_processor.sv:91$510_ADDR[2:0]$620
+    19/39: $2$memwr$\next_game_state$src/game_processor.sv:98$513_EN[7:0]$631
+    20/39: $2$memwr$\next_game_state$src/game_processor.sv:98$513_DATA[7:0]$630
+    21/39: $2$memwr$\next_game_state$src/game_processor.sv:98$513_ADDR[2:0]$629
+    22/39: $2$memwr$\next_game_state$src/game_processor.sv:96$512_EN[7:0]$628
+    23/39: $2$memwr$\next_game_state$src/game_processor.sv:96$512_DATA[7:0]$627
+    24/39: $2$memwr$\next_game_state$src/game_processor.sv:96$512_ADDR[2:0]$626
+    25/39: $1$memwr$\next_game_state$src/game_processor.sv:98$513_EN[7:0]$614
+    26/39: $1$memwr$\next_game_state$src/game_processor.sv:98$513_DATA[7:0]$613
+    27/39: $1$memwr$\next_game_state$src/game_processor.sv:98$513_ADDR[2:0]$612
+    28/39: $1$memwr$\next_game_state$src/game_processor.sv:96$512_EN[7:0]$611
+    29/39: $1$memwr$\next_game_state$src/game_processor.sv:96$512_DATA[7:0]$610
+    30/39: $1$memwr$\next_game_state$src/game_processor.sv:96$512_ADDR[2:0]$609
+    31/39: $1$memwr$\next_game_state$src/game_processor.sv:93$511_EN[7:0]$608
+    32/39: $1$memwr$\next_game_state$src/game_processor.sv:93$511_DATA[7:0]$607
+    33/39: $1$memwr$\next_game_state$src/game_processor.sv:93$511_ADDR[2:0]$606
+    34/39: $1$memwr$\next_game_state$src/game_processor.sv:91$510_EN[7:0]$605
+    35/39: $1$memwr$\next_game_state$src/game_processor.sv:91$510_DATA[7:0]$604
+    36/39: $1$memwr$\next_game_state$src/game_processor.sv:91$510_ADDR[2:0]$603
+    37/39: $1$mem2bits$\game_state$src/game_processor.sv:89$509[7:0]$602
+    38/39: $0\j[2:0]
+    39/39: $0\i[2:0]
+Creating decoders for process `\game_processor.$proc$src/game_processor.sv:70$522'.
+     1/9: $1$mem2bits$\game_state$src/game_processor.sv:76$508[7:0]$539
+     2/9: $1$mem2bits$\game_state$src/game_processor.sv:76$507[7:0]$538
+     3/9: $1$mem2bits$\game_state$src/game_processor.sv:75$506[7:0]$537
+     4/9: $1$mem2bits$\game_state$src/game_processor.sv:75$505[7:0]$536
+     5/9: $1$mem2bits$\game_state$src/game_processor.sv:74$504[7:0]$535
+     6/9: $1$mem2bits$\game_state$src/game_processor.sv:74$503[7:0]$534
+     7/9: $1$mem2bits$\game_state$src/game_processor.sv:73$502[7:0]$533
+     8/9: $1$mem2bits$\game_state$src/game_processor.sv:73$501[7:0]$532
+     9/9: $0\total[4:0]
+Creating decoders for process `\game_processor.$proc$src/game_processor.sv:64$518'.
+Creating decoders for process `\game_processor.$proc$src/game_processor.sv:35$515'.
+     1/5: $5\next_state[1:0]
+     2/5: $4\next_state[1:0]
+     3/5: $3\next_state[1:0]
+     4/5: $2\next_state[1:0]
+     5/5: $1\next_state[1:0]
+Creating decoders for process `$paramod$1901fc7abacd370eb9714ede36688d677700ccd8\memory.$proc$src/memory.sv:24$491'.
+     1/3: $1$memwr$\mem$src/memory.sv:26$490_EN[7:0]$497
+     2/3: $1$memwr$\mem$src/memory.sv:26$490_DATA[7:0]$496
+     3/3: $1$memwr$\mem$src/memory.sv:26$490_ADDR[5:0]$495
+Creating decoders for process `\game_controller.$proc$src/game_controller.sv:71$489'.
+Creating decoders for process `\game_controller.$proc$src/game_controller.sv:70$488'.
+Creating decoders for process `\game_controller.$proc$src/game_controller.sv:25$487'.
+Creating decoders for process `\game_controller.$proc$src/game_controller.sv:22$486'.
+Creating decoders for process `\game_controller.$proc$src/game_controller.sv:74$483'.
+Creating decoders for process `\game_controller.$proc$src/game_controller.sv:112$476'.
+     1/3: $1$memwr$\game_state$src/game_controller.sv:114$445_EN[7:0]$482
+     2/3: $1$memwr$\game_state$src/game_controller.sv:114$445_DATA[7:0]$481
+     3/3: $1$memwr$\game_state$src/game_controller.sv:114$445_ADDR[2:0]$480
+Creating decoders for process `\game_controller.$proc$src/game_controller.sv:88$462'.
+     1/3: $1$memwr$\game_state$src/game_controller.sv:90$444_EN[7:0]$469
+     2/3: $1$memwr$\game_state$src/game_controller.sv:90$444_DATA[7:0]$468
+     3/3: $1$memwr$\game_state$src/game_controller.sv:90$444_ADDR[2:0]$467
+Creating decoders for process `\game_controller.$proc$src/game_controller.sv:76$454'.
+     1/3: $0\j[2:0]
+     2/3: $0\i[2:0]
+     3/3: $0\memory_address[5:0]
+Creating decoders for process `\game_controller.$proc$src/game_controller.sv:44$450'.
+     1/5: $5\next_state[1:0]
+     2/5: $4\next_state[1:0]
+     3/5: $3\next_state[1:0]
+     4/5: $2\next_state[1:0]
+     5/5: $1\next_state[1:0]
+Creating decoders for process `\game_controller.$proc$src/game_controller.sv:40$449'.
+Creating decoders for process `\display_controller.$proc$src/display_controller.sv:31$442'.
+Creating decoders for process `\display_controller.$proc$src/display_controller.sv:30$441'.
+Creating decoders for process `\display_controller.$proc$src/display_controller.sv:29$440'.
+Creating decoders for process `\display_controller.$proc$src/display_controller.sv:26$439'.
+Creating decoders for process `\display_controller.$proc$src/display_controller.sv:14$438'.
+Creating decoders for process `\display_controller.$proc$src/display_controller.sv:96$433'.
+     1/1: $0\idle_counter[24:0]
+Creating decoders for process `\display_controller.$proc$src/display_controller.sv:87$430'.
+     1/1: $0\transmit_counter[8:0]
+Creating decoders for process `\display_controller.$proc$src/display_controller.sv:80$426'.
+     1/1: $0\pixel_counter[5:0]
+Creating decoders for process `\display_controller.$proc$src/display_controller.sv:66$423'.
+     1/2: $2\next_transmit_phase[2:0]
+     2/2: $1\next_transmit_phase[2:0]
+Creating decoders for process `\display_controller.$proc$src/display_controller.sv:45$420'.
+     1/4: $4\next_state[1:0]
+     2/4: $3\next_state[1:0]
+     3/4: $2\next_state[1:0]
+     4/4: $1\next_state[1:0]
+Creating decoders for process `\display_controller.$proc$src/display_controller.sv:40$419'.
+Creating decoders for process `\ws2812b.$proc$src/ws2812b.sv:19$415'.
+Creating decoders for process `\ws2812b.$proc$src/ws2812b.sv:18$414'.
+Creating decoders for process `\ws2812b.$proc$src/ws2812b.sv:17$413'.
+Creating decoders for process `\ws2812b.$proc$src/ws2812b.sv:43$405'.
+     1/2: $2\ws2812b_out[0:0]
+     2/2: $1\ws2812b_out[0:0]
+Creating decoders for process `\ws2812b.$proc$src/ws2812b.sv:21$400'.
+     1/3: $0\bit_being_sent[0:0]
+     2/3: $0\cycle_count[3:0]
+     3/3: $0\state[0:0]
+Creating decoders for process `\top.$proc$src/top.sv:210$399'.
+Creating decoders for process `\top.$proc$src/top.sv:209$398'.
+Creating decoders for process `\top.$proc$src/top.sv:177$397'.
+Creating decoders for process `\top.$proc$src/top.sv:253$396'.
+     1/1: $0\shift_reg[23:0]
+Creating decoders for process `\top.$proc$src/top.sv:242$389'.
+     1/4: $2\get_color$func$src/top.sv:245$381.$result[23:0]$395
+     2/4: $1\pixel_color[23:0]
+     3/4: $1\get_color$func$src/top.sv:245$381.$result[23:0]$393
+     4/4: $1\get_color$func$src/top.sv:245$381.state[2:0]$394
+Creating decoders for process `\top.$proc$src/top.sv:212$384'.
+     1/1: $0\color_state[2:0]
+
+7.4.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\game_processor.\next_state' from process `\game_processor.$proc$src/game_processor.sv:35$515'.
+No latch inferred for signal `\game_controller.$mem2bits$\game_state$src/game_controller.sv:74$443' from process `\game_controller.$proc$src/game_controller.sv:74$483'.
+No latch inferred for signal `\game_controller.\next_state' from process `\game_controller.$proc$src/game_controller.sv:44$450'.
+No latch inferred for signal `\display_controller.\next_transmit_phase' from process `\display_controller.$proc$src/display_controller.sv:66$423'.
+No latch inferred for signal `\display_controller.\next_state' from process `\display_controller.$proc$src/display_controller.sv:45$420'.
+No latch inferred for signal `\ws2812b.\ws2812b_out' from process `\ws2812b.$proc$src/ws2812b.sv:43$405'.
+No latch inferred for signal `\top.\pixel_color' from process `\top.$proc$src/top.sv:242$389'.
+No latch inferred for signal `\top.\get_color$func$src/top.sv:245$381.$result' from process `\top.$proc$src/top.sv:242$389'.
+No latch inferred for signal `\top.\get_color$func$src/top.sv:245$381.state' from process `\top.$proc$src/top.sv:242$389'.
+
+7.4.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\game_processor.$memwr$\game_state$src/game_processor.sv:116$514_ADDR' using process `\game_processor.$proc$src/game_processor.sv:114$664'.
+  created $dff cell `$procdff$1160' with positive edge clock.
+Creating register for signal `\game_processor.$memwr$\game_state$src/game_processor.sv:116$514_DATA' using process `\game_processor.$proc$src/game_processor.sv:114$664'.
+  created $dff cell `$procdff$1161' with positive edge clock.
+Creating register for signal `\game_processor.$memwr$\game_state$src/game_processor.sv:116$514_EN' using process `\game_processor.$proc$src/game_processor.sv:114$664'.
+  created $dff cell `$procdff$1162' with positive edge clock.
+Creating register for signal `\game_processor.\address' using process `\game_processor.$proc$src/game_processor.sv:106$658'.
+  created $dff cell `$procdff$1163' with positive edge clock.
+Creating register for signal `\game_processor.\i' using process `\game_processor.$proc$src/game_processor.sv:80$587'.
+  created $dff cell `$procdff$1164' with positive edge clock.
+Creating register for signal `\game_processor.\j' using process `\game_processor.$proc$src/game_processor.sv:80$587'.
+  created $dff cell `$procdff$1165' with positive edge clock.
+Creating register for signal `\game_processor.$mem2bits$\game_state$src/game_processor.sv:89$509' using process `\game_processor.$proc$src/game_processor.sv:80$587'.
+  created $dff cell `$procdff$1166' with positive edge clock.
+Creating register for signal `\game_processor.$memwr$\next_game_state$src/game_processor.sv:91$510_ADDR' using process `\game_processor.$proc$src/game_processor.sv:80$587'.
+  created $dff cell `$procdff$1167' with positive edge clock.
+Creating register for signal `\game_processor.$memwr$\next_game_state$src/game_processor.sv:91$510_DATA' using process `\game_processor.$proc$src/game_processor.sv:80$587'.
+  created $dff cell `$procdff$1168' with positive edge clock.
+Creating register for signal `\game_processor.$memwr$\next_game_state$src/game_processor.sv:91$510_EN' using process `\game_processor.$proc$src/game_processor.sv:80$587'.
+  created $dff cell `$procdff$1169' with positive edge clock.
+Creating register for signal `\game_processor.$memwr$\next_game_state$src/game_processor.sv:93$511_ADDR' using process `\game_processor.$proc$src/game_processor.sv:80$587'.
+  created $dff cell `$procdff$1170' with positive edge clock.
+Creating register for signal `\game_processor.$memwr$\next_game_state$src/game_processor.sv:93$511_DATA' using process `\game_processor.$proc$src/game_processor.sv:80$587'.
+  created $dff cell `$procdff$1171' with positive edge clock.
+Creating register for signal `\game_processor.$memwr$\next_game_state$src/game_processor.sv:93$511_EN' using process `\game_processor.$proc$src/game_processor.sv:80$587'.
+  created $dff cell `$procdff$1172' with positive edge clock.
+Creating register for signal `\game_processor.$memwr$\next_game_state$src/game_processor.sv:96$512_ADDR' using process `\game_processor.$proc$src/game_processor.sv:80$587'.
+  created $dff cell `$procdff$1173' with positive edge clock.
+Creating register for signal `\game_processor.$memwr$\next_game_state$src/game_processor.sv:96$512_DATA' using process `\game_processor.$proc$src/game_processor.sv:80$587'.
+  created $dff cell `$procdff$1174' with positive edge clock.
+Creating register for signal `\game_processor.$memwr$\next_game_state$src/game_processor.sv:96$512_EN' using process `\game_processor.$proc$src/game_processor.sv:80$587'.
+  created $dff cell `$procdff$1175' with positive edge clock.
+Creating register for signal `\game_processor.$memwr$\next_game_state$src/game_processor.sv:98$513_ADDR' using process `\game_processor.$proc$src/game_processor.sv:80$587'.
+  created $dff cell `$procdff$1176' with positive edge clock.
+Creating register for signal `\game_processor.$memwr$\next_game_state$src/game_processor.sv:98$513_DATA' using process `\game_processor.$proc$src/game_processor.sv:80$587'.
+  created $dff cell `$procdff$1177' with positive edge clock.
+Creating register for signal `\game_processor.$memwr$\next_game_state$src/game_processor.sv:98$513_EN' using process `\game_processor.$proc$src/game_processor.sv:80$587'.
+  created $dff cell `$procdff$1178' with positive edge clock.
+Creating register for signal `\game_processor.\total' using process `\game_processor.$proc$src/game_processor.sv:70$522'.
+  created $dff cell `$procdff$1179' with negative edge clock.
+Creating register for signal `\game_processor.$mem2bits$\game_state$src/game_processor.sv:73$501' using process `\game_processor.$proc$src/game_processor.sv:70$522'.
+  created $dff cell `$procdff$1180' with negative edge clock.
+Creating register for signal `\game_processor.$mem2bits$\game_state$src/game_processor.sv:73$502' using process `\game_processor.$proc$src/game_processor.sv:70$522'.
+  created $dff cell `$procdff$1181' with negative edge clock.
+Creating register for signal `\game_processor.$mem2bits$\game_state$src/game_processor.sv:74$503' using process `\game_processor.$proc$src/game_processor.sv:70$522'.
+  created $dff cell `$procdff$1182' with negative edge clock.
+Creating register for signal `\game_processor.$mem2bits$\game_state$src/game_processor.sv:74$504' using process `\game_processor.$proc$src/game_processor.sv:70$522'.
+  created $dff cell `$procdff$1183' with negative edge clock.
+Creating register for signal `\game_processor.$mem2bits$\game_state$src/game_processor.sv:75$505' using process `\game_processor.$proc$src/game_processor.sv:70$522'.
+  created $dff cell `$procdff$1184' with negative edge clock.
+Creating register for signal `\game_processor.$mem2bits$\game_state$src/game_processor.sv:75$506' using process `\game_processor.$proc$src/game_processor.sv:70$522'.
+  created $dff cell `$procdff$1185' with negative edge clock.
+Creating register for signal `\game_processor.$mem2bits$\game_state$src/game_processor.sv:76$507' using process `\game_processor.$proc$src/game_processor.sv:70$522'.
+  created $dff cell `$procdff$1186' with negative edge clock.
+Creating register for signal `\game_processor.$mem2bits$\game_state$src/game_processor.sv:76$508' using process `\game_processor.$proc$src/game_processor.sv:70$522'.
+  created $dff cell `$procdff$1187' with negative edge clock.
+Creating register for signal `\game_processor.\state' using process `\game_processor.$proc$src/game_processor.sv:64$518'.
+  created $dff cell `$procdff$1188' with positive edge clock.
+Creating register for signal `$paramod$1901fc7abacd370eb9714ede36688d677700ccd8\memory.\data_out' using process `$paramod$1901fc7abacd370eb9714ede36688d677700ccd8\memory.$proc$src/memory.sv:24$491'.
+  created $dff cell `$procdff$1189' with negative edge clock.
+Creating register for signal `$paramod$1901fc7abacd370eb9714ede36688d677700ccd8\memory.$memwr$\mem$src/memory.sv:26$490_ADDR' using process `$paramod$1901fc7abacd370eb9714ede36688d677700ccd8\memory.$proc$src/memory.sv:24$491'.
+  created $dff cell `$procdff$1190' with negative edge clock.
+Creating register for signal `$paramod$1901fc7abacd370eb9714ede36688d677700ccd8\memory.$memwr$\mem$src/memory.sv:26$490_DATA' using process `$paramod$1901fc7abacd370eb9714ede36688d677700ccd8\memory.$proc$src/memory.sv:24$491'.
+  created $dff cell `$procdff$1191' with negative edge clock.
+Creating register for signal `$paramod$1901fc7abacd370eb9714ede36688d677700ccd8\memory.$memwr$\mem$src/memory.sv:26$490_EN' using process `$paramod$1901fc7abacd370eb9714ede36688d677700ccd8\memory.$proc$src/memory.sv:24$491'.
+  created $dff cell `$procdff$1192' with negative edge clock.
+Creating register for signal `\game_controller.$memwr$\game_state$src/game_controller.sv:114$445_ADDR' using process `\game_controller.$proc$src/game_controller.sv:112$476'.
+  created $dff cell `$procdff$1193' with positive edge clock.
+Creating register for signal `\game_controller.$memwr$\game_state$src/game_controller.sv:114$445_DATA' using process `\game_controller.$proc$src/game_controller.sv:112$476'.
+  created $dff cell `$procdff$1194' with positive edge clock.
+Creating register for signal `\game_controller.$memwr$\game_state$src/game_controller.sv:114$445_EN' using process `\game_controller.$proc$src/game_controller.sv:112$476'.
+  created $dff cell `$procdff$1195' with positive edge clock.
+Creating register for signal `\game_controller.$memwr$\game_state$src/game_controller.sv:90$444_ADDR' using process `\game_controller.$proc$src/game_controller.sv:88$462'.
+  created $dff cell `$procdff$1196' with positive edge clock.
+Creating register for signal `\game_controller.$memwr$\game_state$src/game_controller.sv:90$444_DATA' using process `\game_controller.$proc$src/game_controller.sv:88$462'.
+  created $dff cell `$procdff$1197' with positive edge clock.
+Creating register for signal `\game_controller.$memwr$\game_state$src/game_controller.sv:90$444_EN' using process `\game_controller.$proc$src/game_controller.sv:88$462'.
+  created $dff cell `$procdff$1198' with positive edge clock.
+Creating register for signal `\game_controller.\memory_address' using process `\game_controller.$proc$src/game_controller.sv:76$454'.
+  created $dff cell `$procdff$1199' with positive edge clock.
+Creating register for signal `\game_controller.\i' using process `\game_controller.$proc$src/game_controller.sv:76$454'.
+  created $dff cell `$procdff$1200' with positive edge clock.
+Creating register for signal `\game_controller.\j' using process `\game_controller.$proc$src/game_controller.sv:76$454'.
+  created $dff cell `$procdff$1201' with positive edge clock.
+Creating register for signal `\game_controller.\state' using process `\game_controller.$proc$src/game_controller.sv:40$449'.
+  created $dff cell `$procdff$1202' with positive edge clock.
+Creating register for signal `\display_controller.\idle_counter' using process `\display_controller.$proc$src/display_controller.sv:96$433'.
+  created $dff cell `$procdff$1203' with positive edge clock.
+Creating register for signal `\display_controller.\transmit_counter' using process `\display_controller.$proc$src/display_controller.sv:87$430'.
+  created $dff cell `$procdff$1204' with positive edge clock.
+Creating register for signal `\display_controller.\pixel_counter' using process `\display_controller.$proc$src/display_controller.sv:80$426'.
+  created $dff cell `$procdff$1205' with negative edge clock.
+Creating register for signal `\display_controller.\state' using process `\display_controller.$proc$src/display_controller.sv:40$419'.
+  created $dff cell `$procdff$1206' with positive edge clock.
+Creating register for signal `\display_controller.\transmit_phase' using process `\display_controller.$proc$src/display_controller.sv:40$419'.
+  created $dff cell `$procdff$1207' with positive edge clock.
+Creating register for signal `\ws2812b.\state' using process `\ws2812b.$proc$src/ws2812b.sv:21$400'.
+  created $dff cell `$procdff$1208' with positive edge clock.
+Creating register for signal `\ws2812b.\cycle_count' using process `\ws2812b.$proc$src/ws2812b.sv:21$400'.
+  created $dff cell `$procdff$1209' with positive edge clock.
+Creating register for signal `\ws2812b.\bit_being_sent' using process `\ws2812b.$proc$src/ws2812b.sv:21$400'.
+  created $dff cell `$procdff$1210' with positive edge clock.
+Creating register for signal `\top.\shift_reg' using process `\top.$proc$src/top.sv:253$396'.
+  created $dff cell `$procdff$1211' with positive edge clock.
+Creating register for signal `\top.\color_state' using process `\top.$proc$src/top.sv:212$384'.
+  created $dff cell `$procdff$1212' with positive edge clock.
+Creating register for signal `\top.\prev_game_done' using process `\top.$proc$src/top.sv:212$384'.
+  created $dff cell `$procdff$1213' with positive edge clock.
+
+7.4.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+7.4.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `game_processor.$proc$src/game_processor.sv:33$676'.
+Removing empty process `game_processor.$proc$src/game_processor.sv:32$675'.
+Removing empty process `game_processor.$proc$src/game_processor.sv:31$674'.
+Removing empty process `game_processor.$proc$src/game_processor.sv:27$673'.
+Removing empty process `game_processor.$proc$src/game_processor.sv:22$672'.
+Found and cleaned up 1 empty switch in `\game_processor.$proc$src/game_processor.sv:114$664'.
+Removing empty process `game_processor.$proc$src/game_processor.sv:114$664'.
+Found and cleaned up 1 empty switch in `\game_processor.$proc$src/game_processor.sv:106$658'.
+Removing empty process `game_processor.$proc$src/game_processor.sv:106$658'.
+Found and cleaned up 5 empty switches in `\game_processor.$proc$src/game_processor.sv:80$587'.
+Removing empty process `game_processor.$proc$src/game_processor.sv:80$587'.
+Found and cleaned up 1 empty switch in `\game_processor.$proc$src/game_processor.sv:70$522'.
+Removing empty process `game_processor.$proc$src/game_processor.sv:70$522'.
+Removing empty process `game_processor.$proc$src/game_processor.sv:64$518'.
+Found and cleaned up 5 empty switches in `\game_processor.$proc$src/game_processor.sv:35$515'.
+Removing empty process `game_processor.$proc$src/game_processor.sv:35$515'.
+Found and cleaned up 1 empty switch in `$paramod$1901fc7abacd370eb9714ede36688d677700ccd8\memory.$proc$src/memory.sv:24$491'.
+Removing empty process `$paramod$1901fc7abacd370eb9714ede36688d677700ccd8\memory.$proc$src/memory.sv:24$491'.
+Removing empty process `game_controller.$proc$src/game_controller.sv:71$489'.
+Removing empty process `game_controller.$proc$src/game_controller.sv:70$488'.
+Removing empty process `game_controller.$proc$src/game_controller.sv:25$487'.
+Removing empty process `game_controller.$proc$src/game_controller.sv:22$486'.
+Removing empty process `game_controller.$proc$src/game_controller.sv:74$483'.
+Found and cleaned up 1 empty switch in `\game_controller.$proc$src/game_controller.sv:112$476'.
+Removing empty process `game_controller.$proc$src/game_controller.sv:112$476'.
+Found and cleaned up 1 empty switch in `\game_controller.$proc$src/game_controller.sv:88$462'.
+Removing empty process `game_controller.$proc$src/game_controller.sv:88$462'.
+Found and cleaned up 2 empty switches in `\game_controller.$proc$src/game_controller.sv:76$454'.
+Removing empty process `game_controller.$proc$src/game_controller.sv:76$454'.
+Found and cleaned up 5 empty switches in `\game_controller.$proc$src/game_controller.sv:44$450'.
+Removing empty process `game_controller.$proc$src/game_controller.sv:44$450'.
+Removing empty process `game_controller.$proc$src/game_controller.sv:40$449'.
+Removing empty process `display_controller.$proc$src/display_controller.sv:31$442'.
+Removing empty process `display_controller.$proc$src/display_controller.sv:30$441'.
+Removing empty process `display_controller.$proc$src/display_controller.sv:29$440'.
+Removing empty process `display_controller.$proc$src/display_controller.sv:26$439'.
+Removing empty process `display_controller.$proc$src/display_controller.sv:14$438'.
+Found and cleaned up 1 empty switch in `\display_controller.$proc$src/display_controller.sv:96$433'.
+Removing empty process `display_controller.$proc$src/display_controller.sv:96$433'.
+Found and cleaned up 1 empty switch in `\display_controller.$proc$src/display_controller.sv:87$430'.
+Removing empty process `display_controller.$proc$src/display_controller.sv:87$430'.
+Found and cleaned up 1 empty switch in `\display_controller.$proc$src/display_controller.sv:80$426'.
+Removing empty process `display_controller.$proc$src/display_controller.sv:80$426'.
+Found and cleaned up 2 empty switches in `\display_controller.$proc$src/display_controller.sv:66$423'.
+Removing empty process `display_controller.$proc$src/display_controller.sv:66$423'.
+Found and cleaned up 4 empty switches in `\display_controller.$proc$src/display_controller.sv:45$420'.
+Removing empty process `display_controller.$proc$src/display_controller.sv:45$420'.
+Removing empty process `display_controller.$proc$src/display_controller.sv:40$419'.
+Removing empty process `ws2812b.$proc$src/ws2812b.sv:19$415'.
+Removing empty process `ws2812b.$proc$src/ws2812b.sv:18$414'.
+Removing empty process `ws2812b.$proc$src/ws2812b.sv:17$413'.
+Found and cleaned up 2 empty switches in `\ws2812b.$proc$src/ws2812b.sv:43$405'.
+Removing empty process `ws2812b.$proc$src/ws2812b.sv:43$405'.
+Found and cleaned up 4 empty switches in `\ws2812b.$proc$src/ws2812b.sv:21$400'.
+Removing empty process `ws2812b.$proc$src/ws2812b.sv:21$400'.
+Removing empty process `top.$proc$src/top.sv:210$399'.
+Removing empty process `top.$proc$src/top.sv:209$398'.
+Removing empty process `top.$proc$src/top.sv:177$397'.
+Found and cleaned up 2 empty switches in `\top.$proc$src/top.sv:253$396'.
+Removing empty process `top.$proc$src/top.sv:253$396'.
+Found and cleaned up 2 empty switches in `\top.$proc$src/top.sv:242$389'.
+Removing empty process `top.$proc$src/top.sv:242$389'.
+Found and cleaned up 2 empty switches in `\top.$proc$src/top.sv:212$384'.
+Removing empty process `top.$proc$src/top.sv:212$384'.
+Cleaned up 44 empty switches.
+
+7.4.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module game_processor.
+<suppressed ~4 debug messages>
+Optimizing module $paramod$1901fc7abacd370eb9714ede36688d677700ccd8\memory.
+Optimizing module game_controller.
+<suppressed ~4 debug messages>
+Optimizing module display_controller.
+<suppressed ~5 debug messages>
+Optimizing module ws2812b.
+<suppressed ~13 debug messages>
+Optimizing module top.
+<suppressed ~2 debug messages>
+
+7.5. Executing FLATTEN pass (flatten design).
+Deleting now unused module game_processor.
+Deleting now unused module $paramod$1901fc7abacd370eb9714ede36688d677700ccd8\memory.
+Deleting now unused module game_controller.
+Deleting now unused module display_controller.
+Deleting now unused module ws2812b.
+<suppressed ~5 debug messages>
+
+7.6. Executing TRIBUF pass.
+
+7.7. Executing DEMINOUT pass (demote inout ports to input or output).
+
+7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~24 debug messages>
+
+7.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 46 unused cells and 388 unused wires.
+<suppressed ~47 debug messages>
+
+7.10. Executing CHECK pass (checking for obvious problems).
+Checking module top...
+Found and reported 0 problems.
+
+7.11. Executing OPT pass (performing simple optimizations).
+
+7.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+7.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+<suppressed ~168 debug messages>
+Removed a total of 56 cells.
+
+7.11.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port A of cell $flatten\LED_matrix.$procmux$1126: \LED_matrix.state -> 1'0
+      Replacing known input bits on port B of cell $flatten\LED_matrix.$procmux$1124: \LED_matrix.state -> 1'1
+      Replacing known input bits on port A of cell $flatten\LED_matrix.$procmux$1128: \LED_matrix.state -> 1'0
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $flatten\display_controller_inst.$procmux$1070.
+    dead port 2/2 on $mux $flatten\display_controller_inst.$procmux$1077.
+    dead port 2/2 on $mux $flatten\display_controller_inst.$procmux$1085.
+    dead port 2/2 on $mux $flatten\LED_matrix.$procmux$1096.
+    dead port 2/2 on $mux $flatten\game_controller_inst.$procmux$1019.
+    dead port 2/2 on $mux $flatten\game_controller_inst.$procmux$1025.
+    dead port 2/2 on $mux $flatten\game_controller_inst.$procmux$1032.
+    dead port 2/2 on $mux $flatten\game_controller_inst.$procmux$1040.
+    dead port 2/2 on $mux $flatten\display_controller_inst.$procmux$1061.
+    dead port 1/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$693.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$695.
+    dead port 1/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$702.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$704.
+    dead port 1/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$711.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$713.
+    dead port 1/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$720.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$722.
+    dead port 1/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$729.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$731.
+    dead port 1/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$738.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$740.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$747.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$749.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$756.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$758.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$765.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$767.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$774.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$776.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$783.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$785.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$792.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$794.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$800.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$806.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$812.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$818.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$824.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$830.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$836.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$842.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$848.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$854.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$860.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$866.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$949.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$955.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$962.
+    dead port 2/2 on $mux $flatten\game_controller_inst.\game_processor.$procmux$970.
+    dead port 2/2 on $mux $procmux$1145.
+Removed 50 multiplexer ports.
+<suppressed ~197 debug messages>
+
+7.11.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+    Consolidated identical input bits for $mux cell $flatten\game_controller_inst.$procmux$987:
+      Old ports: A=8'00000000, B=8'11111111, Y=$flatten\game_controller_inst.$0$memwr$\game_state$src/game_controller.sv:114$445_EN[7:0]$479
+      New ports: A=1'0, B=1'1, Y=$flatten\game_controller_inst.$0$memwr$\game_state$src/game_controller.sv:114$445_EN[7:0]$479 [0]
+      New connections: $flatten\game_controller_inst.$0$memwr$\game_state$src/game_controller.sv:114$445_EN[7:0]$479 [7:1] = { $flatten\game_controller_inst.$0$memwr$\game_state$src/game_controller.sv:114$445_EN[7:0]$479 [0] $flatten\game_controller_inst.$0$memwr$\game_state$src/game_controller.sv:114$445_EN[7:0]$479 [0] $flatten\game_controller_inst.$0$memwr$\game_state$src/game_controller.sv:114$445_EN[7:0]$479 [0] $flatten\game_controller_inst.$0$memwr$\game_state$src/game_controller.sv:114$445_EN[7:0]$479 [0] $flatten\game_controller_inst.$0$memwr$\game_state$src/game_controller.sv:114$445_EN[7:0]$479 [0] $flatten\game_controller_inst.$0$memwr$\game_state$src/game_controller.sv:114$445_EN[7:0]$479 [0] $flatten\game_controller_inst.$0$memwr$\game_state$src/game_controller.sv:114$445_EN[7:0]$479 [0] }
+    Consolidated identical input bits for $mux cell $flatten\game_controller_inst.\game_processor.$procmux$678:
+      Old ports: A=8'00000000, B=8'11111111, Y=$flatten\game_controller_inst.\game_processor.$0$memwr$\game_state$src/game_processor.sv:116$514_EN[7:0]$667
+      New ports: A=1'0, B=1'1, Y=$flatten\game_controller_inst.\game_processor.$0$memwr$\game_state$src/game_processor.sv:116$514_EN[7:0]$667 [0]
+      New connections: $flatten\game_controller_inst.\game_processor.$0$memwr$\game_state$src/game_processor.sv:116$514_EN[7:0]$667 [7:1] = { $flatten\game_controller_inst.\game_processor.$0$memwr$\game_state$src/game_processor.sv:116$514_EN[7:0]$667 [0] $flatten\game_controller_inst.\game_processor.$0$memwr$\game_state$src/game_processor.sv:116$514_EN[7:0]$667 [0] $flatten\game_controller_inst.\game_processor.$0$memwr$\game_state$src/game_processor.sv:116$514_EN[7:0]$667 [0] $flatten\game_controller_inst.\game_processor.$0$memwr$\game_state$src/game_processor.sv:116$514_EN[7:0]$667 [0] $flatten\game_controller_inst.\game_processor.$0$memwr$\game_state$src/game_processor.sv:116$514_EN[7:0]$667 [0] $flatten\game_controller_inst.\game_processor.$0$memwr$\game_state$src/game_processor.sv:116$514_EN[7:0]$667 [0] $flatten\game_controller_inst.\game_processor.$0$memwr$\game_state$src/game_processor.sv:116$514_EN[7:0]$667 [0] }
+    Consolidated identical input bits for $mux cell $flatten\memory_inst.$procmux$978:
+      Old ports: A=8'00000000, B=8'11111111, Y=$flatten\memory_inst.$0$memwr$\mem$src/memory.sv:26$490_EN[7:0]$494
+      New ports: A=1'0, B=1'1, Y=$flatten\memory_inst.$0$memwr$\mem$src/memory.sv:26$490_EN[7:0]$494 [0]
+      New connections: $flatten\memory_inst.$0$memwr$\mem$src/memory.sv:26$490_EN[7:0]$494 [7:1] = { $flatten\memory_inst.$0$memwr$\mem$src/memory.sv:26$490_EN[7:0]$494 [0] $flatten\memory_inst.$0$memwr$\mem$src/memory.sv:26$490_EN[7:0]$494 [0] $flatten\memory_inst.$0$memwr$\mem$src/memory.sv:26$490_EN[7:0]$494 [0] $flatten\memory_inst.$0$memwr$\mem$src/memory.sv:26$490_EN[7:0]$494 [0] $flatten\memory_inst.$0$memwr$\mem$src/memory.sv:26$490_EN[7:0]$494 [0] $flatten\memory_inst.$0$memwr$\mem$src/memory.sv:26$490_EN[7:0]$494 [0] $flatten\memory_inst.$0$memwr$\mem$src/memory.sv:26$490_EN[7:0]$494 [0] }
+  Optimizing cells in module \top.
+Performed a total of 3 changes.
+
+7.11.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+7.11.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.11.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 109 unused wires.
+<suppressed ~1 debug messages>
+
+7.11.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+7.11.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+7.11.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~147 debug messages>
+
+7.11.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+    New ctrl vector for $pmux cell $flatten\LED_matrix.$procmux$1126: $auto$opt_reduce.cc:137:opt_pmux$1228
+  Optimizing cells in module \top.
+Performed a total of 1 changes.
+
+7.11.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Removed a total of 0 cells.
+
+7.11.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.11.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+7.11.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~2 debug messages>
+
+7.11.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+7.11.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~145 debug messages>
+
+7.11.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+7.11.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Removed a total of 0 cells.
+
+7.11.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.11.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+7.11.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+7.11.23. Rerunning OPT passes. (Maybe there is more to do..)
+
+7.11.24. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~145 debug messages>
+
+7.11.25. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+7.11.26. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Removed a total of 0 cells.
+
+7.11.27. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.11.28. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+7.11.29. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+7.11.30. Finished OPT passes. (There is nothing left to do.)
+
+7.12. Executing FSM pass (extract and optimize FSM).
+
+7.12.1. Executing FSM_DETECT pass (finding FSMs in design).
+Not marking top.display_controller_inst.state as FSM state register:
+    Users of register don't seem to benefit from recoding.
+    Register has an initialization value.
+    Circuit seems to be self-resetting.
+Not marking top.display_controller_inst.transmit_phase as FSM state register:
+    Register has an initialization value.
+Not marking top.game_controller_inst.game_processor.state as FSM state register:
+    Register has an initialization value.
+    Circuit seems to be self-resetting.
+Not marking top.game_controller_inst.state as FSM state register:
+    Register has an initialization value.
+    Circuit seems to be self-resetting.
+
+7.12.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+7.12.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+7.12.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+7.12.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+7.12.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+7.12.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+7.12.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+7.13. Executing OPT pass (performing simple optimizations).
+
+7.13.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+7.13.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Removed a total of 0 cells.
+
+7.13.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~145 debug messages>
+
+7.13.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+7.13.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Removed a total of 0 cells.
+
+7.13.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$1212 ($dff) from module top (D = $procmux$1156_Y, Q = \color_state).
+Adding SRST signal on $auto$ff.cc:266:slice$1229 ($dffe) from module top (D = $add$src/top.sv:217$387_Y [2:0], Q = \color_state, rval = 3'000).
+Adding EN signal on $procdff$1211 ($dff) from module top (D = $0\shift_reg[23:0], Q = \shift_reg).
+Adding EN signal on $flatten\game_controller_inst.\game_processor.$procdff$1179 ($dff) from module top (D = $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$586_Y, Q = \game_controller_inst.game_processor.total).
+Adding EN signal on $flatten\game_controller_inst.\game_processor.$procdff$1165 ($dff) from module top (D = $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:74$546_Y [2:0], Q = \game_controller_inst.game_processor.j).
+Adding EN signal on $flatten\game_controller_inst.\game_processor.$procdff$1164 ($dff) from module top (D = $flatten\game_controller_inst.\game_processor.$procmux$915_Y, Q = \game_controller_inst.game_processor.i).
+Adding SRST signal on $auto$ff.cc:266:slice$1238 ($dffe) from module top (D = $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$563_Y [2:0], Q = \game_controller_inst.game_processor.i, rval = 3'000).
+Adding EN signal on $flatten\game_controller_inst.\game_processor.$procdff$1163 ($dff) from module top (D = $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:108$662_Y [2:0], Q = \game_controller_inst.game_processor.address).
+Adding EN signal on $flatten\game_controller_inst.$procdff$1201 ($dff) from module top (D = $flatten\game_controller_inst.$add$src/game_controller.sv:79$459_Y [2:0], Q = \game_controller_inst.j).
+Adding EN signal on $flatten\game_controller_inst.$procdff$1200 ($dff) from module top (D = $flatten\game_controller_inst.$procmux$1010_Y, Q = \game_controller_inst.i).
+Adding SRST signal on $auto$ff.cc:266:slice$1244 ($dffe) from module top (D = $flatten\game_controller_inst.$add$src/game_controller.sv:82$460_Y [2:0], Q = \game_controller_inst.i, rval = 3'000).
+Adding EN signal on $flatten\game_controller_inst.$procdff$1199 ($dff) from module top (D = $flatten\game_controller_inst.$add$src/game_controller.sv:84$461_Y [5:0], Q = \game_controller_inst.memory_address).
+Adding SRST signal on $flatten\display_controller_inst.$procdff$1207 ($dff) from module top (D = $flatten\display_controller_inst.$2\next_transmit_phase[2:0], Q = \display_controller_inst.transmit_phase, rval = 3'001).
+Adding EN signal on $flatten\display_controller_inst.$procdff$1205 ($dff) from module top (D = $flatten\display_controller_inst.$add$src/display_controller.sv:82$429_Y [5:0], Q = \display_controller_inst.pixel_counter).
+Adding SRST signal on $flatten\display_controller_inst.$procdff$1204 ($dff) from module top (D = $flatten\display_controller_inst.$add$src/display_controller.sv:89$432_Y [8:0], Q = \display_controller_inst.transmit_counter, rval = 9'000000000).
+Adding SRST signal on $flatten\display_controller_inst.$procdff$1203 ($dff) from module top (D = $flatten\display_controller_inst.$add$src/display_controller.sv:98$435_Y [24:0], Q = \display_controller_inst.idle_counter, rval = 25'0000000000000000000000000).
+Adding EN signal on $flatten\LED_matrix.$procdff$1210 ($dff) from module top (D = $flatten\LED_matrix.$0\bit_being_sent[0:0], Q = \LED_matrix.bit_being_sent).
+Adding EN signal on $flatten\LED_matrix.$procdff$1209 ($dff) from module top (D = $flatten\LED_matrix.$0\cycle_count[3:0], Q = \LED_matrix.cycle_count).
+
+7.13.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 17 unused cells and 17 unused wires.
+<suppressed ~19 debug messages>
+
+7.13.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~5 debug messages>
+
+7.13.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+7.13.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~117 debug messages>
+
+7.13.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+    New input vector for $reduce_and cell $auto$opt_dff.cc:273:make_patterns_logic$1270: { $auto$opt_dff.cc:247:make_patterns_logic$1265 $auto$opt_dff.cc:247:make_patterns_logic$1267 }
+    New input vector for $reduce_and cell $auto$opt_dff.cc:273:make_patterns_logic$1261: { $auto$opt_dff.cc:247:make_patterns_logic$1254 $auto$opt_dff.cc:247:make_patterns_logic$1256 $auto$opt_dff.cc:247:make_patterns_logic$1258 }
+  Optimizing cells in module \top.
+Performed a total of 2 changes.
+
+7.13.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+7.13.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.13.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~1 debug messages>
+
+7.13.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+7.13.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+7.13.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~117 debug messages>
+
+7.13.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+7.13.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Removed a total of 0 cells.
+
+7.13.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.13.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+7.13.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+7.13.23. Finished OPT passes. (There is nothing left to do.)
+
+7.14. Executing WREDUCE pass (reducing word size of cells).
+Removed top 29 address bits (of 32) from memory read port top.$flatten\game_controller_inst.\game_processor.$memrd$\game_state$src/game_processor.sv:74$542 (game_controller_inst.game_processor.game_state).
+Removed top 29 address bits (of 32) from memory read port top.$flatten\game_controller_inst.\game_processor.$memrd$\game_state$src/game_processor.sv:74$545 (game_controller_inst.game_processor.game_state).
+Removed top 26 address bits (of 32) from memory init port top.$flatten\memory_inst.$meminit$\mem$src/memory.sv:21$499 (memory_inst.mem).
+Removed top 31 bits (of 32) from port B of cell top.$add$src/top.sv:217$387 ($add).
+Removed top 29 bits (of 32) from port Y of cell top.$add$src/top.sv:217$387 ($add).
+Removed top 1 bits (of 3) from port B of cell top.$procmux$1141_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell top.$procmux$1142_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell top.$procmux$1143_CMP0 ($eq).
+Removed top 1 bits (of 2) from port B of cell top.$auto$opt_dff.cc:248:make_patterns_logic$1259 ($ne).
+Removed top 1 bits (of 2) from port B of cell top.$flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531 ($eq).
+Removed top 31 bits (of 32) from port B of cell top.$flatten\game_controller_inst.\game_processor.$sub$src/game_processor.sv:74$543 ($sub).
+Removed top 29 bits (of 32) from port Y of cell top.$flatten\game_controller_inst.\game_processor.$sub$src/game_processor.sv:74$543 ($sub).
+Removed top 31 bits (of 32) from port B of cell top.$flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:74$546 ($add).
+Removed top 29 bits (of 32) from port Y of cell top.$flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:74$546 ($add).
+Removed top 31 bits (of 32) from port B of cell top.$flatten\game_controller_inst.\game_processor.$sub$src/game_processor.sv:73$560 ($sub).
+Removed top 29 bits (of 32) from port Y of cell top.$flatten\game_controller_inst.\game_processor.$sub$src/game_processor.sv:73$560 ($sub).
+Removed top 28 bits (of 32) from port B of cell top.$flatten\game_controller_inst.\game_processor.$shiftx$src/game_processor.sv:73$562 ($shiftx).
+Removed top 31 bits (of 32) from port B of cell top.$flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$563 ($add).
+Removed top 29 bits (of 32) from port Y of cell top.$flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$563 ($add).
+Removed top 28 bits (of 32) from port B of cell top.$flatten\game_controller_inst.\game_processor.$shiftx$src/game_processor.sv:73$565 ($shiftx).
+Removed top 3 bits (of 5) from port Y of cell top.$flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$566 ($add).
+Removed top 3 bits (of 5) from port A of cell top.$flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$568 ($add).
+Removed top 2 bits (of 5) from port Y of cell top.$flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$568 ($add).
+Removed top 2 bits (of 5) from port A of cell top.$flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$570 ($add).
+Removed top 1 bits (of 5) from port Y of cell top.$flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$570 ($add).
+Removed top 28 bits (of 32) from port B of cell top.$flatten\game_controller_inst.\game_processor.$shiftx$src/game_processor.sv:75$573 ($shiftx).
+Removed top 1 bits (of 5) from port A of cell top.$flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$574 ($add).
+Removed top 28 bits (of 32) from port B of cell top.$flatten\game_controller_inst.\game_processor.$shiftx$src/game_processor.sv:75$577 ($shiftx).
+Removed top 28 bits (of 32) from port B of cell top.$flatten\game_controller_inst.\game_processor.$shiftx$src/game_processor.sv:76$581 ($shiftx).
+Removed top 28 bits (of 32) from port B of cell top.$flatten\game_controller_inst.\game_processor.$shiftx$src/game_processor.sv:76$585 ($shiftx).
+Removed top 3 bits (of 5) from port B of cell top.$flatten\game_controller_inst.\game_processor.$lt$src/game_processor.sv:90$632 ($lt).
+Removed top 3 bits (of 5) from port B of cell top.$flatten\game_controller_inst.\game_processor.$gt$src/game_processor.sv:90$633 ($gt).
+Removed top 31 bits (of 32) from port A of cell top.$flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:91$641 ($shl).
+Removed top 24 bits (of 32) from port Y of cell top.$flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:91$641 ($shl).
+Removed top 7 bits (of 8) from port A of cell top.$flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:91$642 ($shl).
+Removed top 30 bits (of 32) from port A of cell top.$flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:93$643 ($shl).
+Removed top 24 bits (of 32) from port Y of cell top.$flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:93$643 ($shl).
+Removed top 3 bits (of 5) from port B of cell top.$flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:95$645 ($eq).
+Removed top 31 bits (of 32) from port B of cell top.$flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:108$662 ($add).
+Removed top 29 bits (of 32) from port Y of cell top.$flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:108$662 ($add).
+Removed top 1 bits (of 2) from mux cell top.$flatten\game_controller_inst.\game_processor.$procmux$953 ($mux).
+Removed top 1 bits (of 2) from mux cell top.$flatten\game_controller_inst.\game_processor.$procmux$968 ($mux).
+Removed top 1 bits (of 2) from mux cell top.$flatten\game_controller_inst.$procmux$1038 ($mux).
+Removed top 1 bits (of 2) from port B of cell top.$flatten\game_controller_inst.$procmux$1033_CMP0 ($eq).
+Removed top 1 bits (of 2) from mux cell top.$flatten\game_controller_inst.$procmux$1023 ($mux).
+Removed top 1 bits (of 2) from port B of cell top.$flatten\game_controller_inst.$eq$src/game_controller.sv:100$475 ($eq).
+Removed top 7 bits (of 8) from port A of cell top.$flatten\game_controller_inst.$shl$src/game_controller.sv:90$473 ($shl).
+Removed top 7 bits (of 8) from port A of cell top.$flatten\game_controller_inst.$shl$src/game_controller.sv:90$472 ($shl).
+Removed top 31 bits (of 32) from port B of cell top.$flatten\game_controller_inst.$add$src/game_controller.sv:84$461 ($add).
+Removed top 26 bits (of 32) from port Y of cell top.$flatten\game_controller_inst.$add$src/game_controller.sv:84$461 ($add).
+Removed top 31 bits (of 32) from port B of cell top.$flatten\game_controller_inst.$add$src/game_controller.sv:82$460 ($add).
+Removed top 29 bits (of 32) from port Y of cell top.$flatten\game_controller_inst.$add$src/game_controller.sv:82$460 ($add).
+Removed top 31 bits (of 32) from port B of cell top.$flatten\game_controller_inst.$add$src/game_controller.sv:79$459 ($add).
+Removed top 29 bits (of 32) from port Y of cell top.$flatten\game_controller_inst.$add$src/game_controller.sv:79$459 ($add).
+Removed top 4 bits (of 8) from mux cell top.$flatten\game_controller_inst.$ternary$src/game_controller.sv:74$453 ($mux).
+Removed top 1 bits (of 2) from port B of cell top.$auto$opt_dff.cc:248:make_patterns_logic$1255 ($ne).
+Removed top 1 bits (of 2) from mux cell top.$flatten\display_controller_inst.$procmux$1068 ($mux).
+Removed top 2 bits (of 3) from port B of cell top.$flatten\display_controller_inst.$procmux$1060_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell top.$flatten\display_controller_inst.$eq$src/display_controller.sv:107$436 ($eq).
+Removed top 31 bits (of 32) from port B of cell top.$flatten\display_controller_inst.$add$src/display_controller.sv:98$435 ($add).
+Removed top 7 bits (of 32) from port Y of cell top.$flatten\display_controller_inst.$add$src/display_controller.sv:98$435 ($add).
+Removed top 1 bits (of 2) from port B of cell top.$flatten\display_controller_inst.$eq$src/display_controller.sv:97$434 ($eq).
+Removed top 31 bits (of 32) from port B of cell top.$flatten\display_controller_inst.$add$src/display_controller.sv:89$432 ($add).
+Removed top 23 bits (of 32) from port Y of cell top.$flatten\display_controller_inst.$add$src/display_controller.sv:89$432 ($add).
+Removed top 31 bits (of 32) from port B of cell top.$flatten\display_controller_inst.$add$src/display_controller.sv:82$429 ($add).
+Removed top 26 bits (of 32) from port Y of cell top.$flatten\display_controller_inst.$add$src/display_controller.sv:82$429 ($add).
+Removed top 1 bits (of 25) from port B of cell top.$flatten\display_controller_inst.$eq$src/display_controller.sv:37$417 ($eq).
+Removed top 1 bits (of 4) from port B of cell top.$flatten\LED_matrix.$lt$src/ws2812b.sv:46$408 ($lt).
+Removed top 31 bits (of 32) from port B of cell top.$flatten\LED_matrix.$add$src/ws2812b.sv:38$404 ($add).
+Removed top 28 bits (of 32) from port Y of cell top.$flatten\LED_matrix.$add$src/ws2812b.sv:38$404 ($add).
+Removed top 29 bits (of 32) from wire top.$add$src/top.sv:217$387_Y.
+Removed top 28 bits (of 32) from wire top.$flatten\LED_matrix.$add$src/ws2812b.sv:38$404_Y.
+Removed top 1 bits (of 2) from wire top.$flatten\display_controller_inst.$4\next_state[1:0].
+Removed top 26 bits (of 32) from wire top.$flatten\display_controller_inst.$add$src/display_controller.sv:82$429_Y.
+Removed top 30 bits (of 32) from wire top.$flatten\display_controller_inst.$add$src/display_controller.sv:98$435_Y.
+Removed top 1 bits (of 2) from wire top.$flatten\game_controller_inst.$2\next_state[1:0].
+Removed top 1 bits (of 2) from wire top.$flatten\game_controller_inst.$4\next_state[1:0].
+Removed top 29 bits (of 32) from wire top.$flatten\game_controller_inst.$add$src/game_controller.sv:79$459_Y.
+Removed top 29 bits (of 32) from wire top.$flatten\game_controller_inst.$add$src/game_controller.sv:82$460_Y.
+Removed top 31 bits (of 32) from wire top.$flatten\game_controller_inst.$add$src/game_controller.sv:84$461_Y.
+Removed top 1 bits (of 2) from wire top.$flatten\game_controller_inst.\game_processor.$2\next_state[1:0].
+Removed top 1 bits (of 2) from wire top.$flatten\game_controller_inst.\game_processor.$4\next_state[1:0].
+Removed top 29 bits (of 32) from wire top.$flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:108$662_Y.
+Removed top 29 bits (of 32) from wire top.$flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$563_Y.
+Removed top 29 bits (of 32) from wire top.$flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:74$546_Y.
+Removed top 29 bits (of 32) from wire top.$flatten\game_controller_inst.\game_processor.$mod$src/game_processor.sv:74$544_Y.
+Removed top 24 bits (of 32) from wire top.$flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:91$641_Y.
+
+7.15. Executing PEEPOPT pass (run peephole optimizers).
+
+7.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 19 unused wires.
+<suppressed ~1 debug messages>
+
+7.17. Executing SHARE pass (SAT-based resource sharing).
+Found 8 cells in module top that may be considered for resource sharing.
+  Analyzing resource sharing options for $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:93$643 ($shl):
+    Found 2 activation_patterns using ctrl signal { $flatten\game_controller_inst.\game_processor.$procmux$694_CMP $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:95$645_Y $flatten\game_controller_inst.\game_processor.$logic_or$src/game_processor.sv:90$634_Y $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y }.
+    Found 4 candidates: $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:91$642 $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:91$641 $flatten\game_controller_inst.$shl$src/game_controller.sv:90$473 $flatten\game_controller_inst.$shl$src/game_controller.sv:90$472
+    Analyzing resource sharing with $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:91$642 ($shl):
+      Found 1 activation_patterns using ctrl signal $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y.
+      Activation pattern for cell $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:93$643: { $flatten\game_controller_inst.\game_processor.$procmux$694_CMP $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:95$645_Y $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y } = 3'011
+      Activation pattern for cell $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:93$643: { $flatten\game_controller_inst.\game_processor.$procmux$694_CMP $flatten\game_controller_inst.\game_processor.$logic_or$src/game_processor.sv:90$634_Y $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y } = 3'101
+      Activation pattern for cell $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:91$642: $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y = 1'1
+      Size of SAT problem: 5 cells, 108 variables, 294 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { $flatten\game_controller_inst.\game_processor.$procmux$694_CMP $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:95$645_Y $flatten\game_controller_inst.\game_processor.$logic_or$src/game_processor.sv:90$634_Y $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y } = 4'0101
+    Analyzing resource sharing with $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:91$641 ($shl):
+      Found 2 activation_patterns using ctrl signal { $flatten\game_controller_inst.\game_processor.$procmux$694_CMP $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:95$645_Y $flatten\game_controller_inst.\game_processor.$logic_or$src/game_processor.sv:90$634_Y $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y }.
+      Activation pattern for cell $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:93$643: { $flatten\game_controller_inst.\game_processor.$procmux$694_CMP $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:95$645_Y $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y } = 3'011
+      Activation pattern for cell $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:93$643: { $flatten\game_controller_inst.\game_processor.$procmux$694_CMP $flatten\game_controller_inst.\game_processor.$logic_or$src/game_processor.sv:90$634_Y $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y } = 3'101
+      Activation pattern for cell $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:91$641: { $flatten\game_controller_inst.\game_processor.$procmux$694_CMP $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:95$645_Y $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y } = 3'001
+      Activation pattern for cell $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:91$641: { $flatten\game_controller_inst.\game_processor.$procmux$694_CMP $flatten\game_controller_inst.\game_processor.$logic_or$src/game_processor.sv:90$634_Y $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y } = 3'111
+      According to the SAT solver this pair of cells can be shared. (Pattern only case)
+      Simplified activation pattern for cell $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:93$643: { $flatten\game_controller_inst.\game_processor.$procmux$694_CMP $flatten\game_controller_inst.\game_processor.$logic_or$src/game_processor.sv:90$634_Y } = 2'10
+      Simplified activation pattern for cell $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:93$643: { $flatten\game_controller_inst.\game_processor.$procmux$694_CMP $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:95$645_Y } = 2'01
+      Simplified activation pattern for cell $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:91$641: { $flatten\game_controller_inst.\game_processor.$procmux$694_CMP $flatten\game_controller_inst.\game_processor.$logic_or$src/game_processor.sv:90$634_Y } = 2'11
+      Simplified activation pattern for cell $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:91$641: { $flatten\game_controller_inst.\game_processor.$procmux$694_CMP $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:95$645_Y } = 2'00
+      Activation signal for $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:93$643: $auto$share.cc:1070:make_cell_activation_logic$1291
+      New cell: $auto$share.cc:669:make_supercell$1298 ($shl)
+  Analyzing resource sharing options for $auto$share.cc:669:make_supercell$1298 ($shl):
+    Found 1 activation_patterns using ctrl signal $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y.
+    Found 3 candidates: $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:91$642 $flatten\game_controller_inst.$shl$src/game_controller.sv:90$473 $flatten\game_controller_inst.$shl$src/game_controller.sv:90$472
+    Analyzing resource sharing with $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:91$642 ($shl):
+      Found 1 activation_patterns using ctrl signal $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y.
+      Activation pattern for cell $auto$share.cc:669:make_supercell$1298: $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y = 1'1
+      Activation pattern for cell $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:91$642: $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y = 1'1
+      Size of SAT problem: 1 cells, 15 variables, 34 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y = 1'1
+    Analyzing resource sharing with $flatten\game_controller_inst.$shl$src/game_controller.sv:90$473 ($shl):
+      Found 1 activation_patterns using ctrl signal $flatten\game_controller_inst.$eq$src/game_controller.sv:77$455_Y.
+      Activation pattern for cell $auto$share.cc:669:make_supercell$1298: $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y = 1'1
+      Activation pattern for cell $flatten\game_controller_inst.$shl$src/game_controller.sv:90$473: $flatten\game_controller_inst.$eq$src/game_controller.sv:77$455_Y = 1'1
+      Size of SAT problem: 2 cells, 28 variables, 65 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { $flatten\game_controller_inst.$eq$src/game_controller.sv:77$455_Y $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y } = 2'11
+    Analyzing resource sharing with $flatten\game_controller_inst.$shl$src/game_controller.sv:90$472 ($shl):
+      Found 1 activation_patterns using ctrl signal $flatten\game_controller_inst.$eq$src/game_controller.sv:77$455_Y.
+      Activation pattern for cell $auto$share.cc:669:make_supercell$1298: $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y = 1'1
+      Activation pattern for cell $flatten\game_controller_inst.$shl$src/game_controller.sv:90$472: $flatten\game_controller_inst.$eq$src/game_controller.sv:77$455_Y = 1'1
+      Size of SAT problem: 2 cells, 28 variables, 65 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { $flatten\game_controller_inst.$eq$src/game_controller.sv:77$455_Y $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y } = 2'11
+  Analyzing resource sharing options for $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:91$642 ($shl):
+    Found 1 activation_patterns using ctrl signal $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y.
+    Found 2 candidates: $flatten\game_controller_inst.$shl$src/game_controller.sv:90$473 $flatten\game_controller_inst.$shl$src/game_controller.sv:90$472
+    Analyzing resource sharing with $flatten\game_controller_inst.$shl$src/game_controller.sv:90$473 ($shl):
+      Found 1 activation_patterns using ctrl signal $flatten\game_controller_inst.$eq$src/game_controller.sv:77$455_Y.
+      Activation pattern for cell $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:91$642: $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y = 1'1
+      Activation pattern for cell $flatten\game_controller_inst.$shl$src/game_controller.sv:90$473: $flatten\game_controller_inst.$eq$src/game_controller.sv:77$455_Y = 1'1
+      Size of SAT problem: 2 cells, 28 variables, 65 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { $flatten\game_controller_inst.$eq$src/game_controller.sv:77$455_Y $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y } = 2'11
+    Analyzing resource sharing with $flatten\game_controller_inst.$shl$src/game_controller.sv:90$472 ($shl):
+      Found 1 activation_patterns using ctrl signal $flatten\game_controller_inst.$eq$src/game_controller.sv:77$455_Y.
+      Activation pattern for cell $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:91$642: $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y = 1'1
+      Activation pattern for cell $flatten\game_controller_inst.$shl$src/game_controller.sv:90$472: $flatten\game_controller_inst.$eq$src/game_controller.sv:77$455_Y = 1'1
+      Size of SAT problem: 2 cells, 28 variables, 65 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { $flatten\game_controller_inst.$eq$src/game_controller.sv:77$455_Y $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:71$531_Y } = 2'11
+  Analyzing resource sharing options for $flatten\game_controller_inst.\game_processor.$memrd$\next_game_state$src/game_processor.sv:112$663 ($memrd):
+    Found 1 activation_patterns using ctrl signal \game_controller_inst.game_processor.write_en.
+    No candidates found.
+  Analyzing resource sharing options for $flatten\game_controller_inst.$shl$src/game_controller.sv:90$473 ($shl):
+    Found 1 activation_patterns using ctrl signal $flatten\game_controller_inst.$eq$src/game_controller.sv:77$455_Y.
+    Found 1 candidates: $flatten\game_controller_inst.$shl$src/game_controller.sv:90$472
+    Analyzing resource sharing with $flatten\game_controller_inst.$shl$src/game_controller.sv:90$472 ($shl):
+      Found 1 activation_patterns using ctrl signal $flatten\game_controller_inst.$eq$src/game_controller.sv:77$455_Y.
+      Activation pattern for cell $flatten\game_controller_inst.$shl$src/game_controller.sv:90$473: $flatten\game_controller_inst.$eq$src/game_controller.sv:77$455_Y = 1'1
+      Activation pattern for cell $flatten\game_controller_inst.$shl$src/game_controller.sv:90$472: $flatten\game_controller_inst.$eq$src/game_controller.sv:77$455_Y = 1'1
+      Size of SAT problem: 1 cells, 11 variables, 22 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: $flatten\game_controller_inst.$eq$src/game_controller.sv:77$455_Y = 1'1
+  Analyzing resource sharing options for $flatten\game_controller_inst.$shl$src/game_controller.sv:90$472 ($shl):
+    Found 1 activation_patterns using ctrl signal $flatten\game_controller_inst.$eq$src/game_controller.sv:77$455_Y.
+    No candidates found.
+  Analyzing resource sharing options for $flatten\game_controller_inst.$memrd$\game_state$src/game_controller.sv:96$474 ($memrd):
+    Found 1 activation_patterns using ctrl signal $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:107$659_Y.
+    Found 1 candidates: $flatten\game_controller_inst.$memrd$\game_state$src/game_controller.sv:74$485
+    Analyzing resource sharing with $flatten\game_controller_inst.$memrd$\game_state$src/game_controller.sv:74$485 ($memrd):
+      Found 1 activation_patterns using ctrl signal \game_controller_inst.write_en.
+      Forbidden control signals for this pair of cells: $flatten\game_controller_inst.$shiftx$src/game_controller.sv:74$452_Y
+      Activation pattern for cell $flatten\game_controller_inst.$memrd$\game_state$src/game_controller.sv:96$474: $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:107$659_Y = 1'1
+      Activation pattern for cell $flatten\game_controller_inst.$memrd$\game_state$src/game_controller.sv:74$485: \game_controller_inst.write_en = 1'1
+      Size of SAT problem: 2 cells, 28 variables, 65 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \game_controller_inst.write_en $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:107$659_Y } = 2'11
+  Analyzing resource sharing options for $flatten\game_controller_inst.$memrd$\game_state$src/game_controller.sv:74$485 ($memrd):
+    Found 1 activation_patterns using ctrl signal \game_controller_inst.write_en.
+    No candidates found.
+Removing 2 cells in module top:
+  Removing cell $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:91$641 ($shl).
+  Removing cell $flatten\game_controller_inst.\game_processor.$shl$src/game_processor.sv:93$643 ($shl).
+
+7.18. Executing TECHMAP pass (map to technology primitives).
+
+7.18.1. Executing Verilog-2005 frontend: C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/cmp2lut.v
+Parsing Verilog input from `C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/cmp2lut.v' to AST representation.
+Generating RTLIL representation for module `\_90_lut_cmp_'.
+Successfully finished Verilog frontend.
+
+7.18.2. Continuing TECHMAP pass.
+Using template $paramod$fd3a338331ce77d5c60504e1108b754e9b73ee37\_90_lut_cmp_ for cells of type $lt.
+Using template $paramod$0922ba22cbed0550a173a5a9e983ce0319f512a3\_90_lut_cmp_ for cells of type $lt.
+No more expansions possible.
+<suppressed ~118 debug messages>
+
+7.19. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~1 debug messages>
+
+7.20. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 9 unused wires.
+<suppressed ~3 debug messages>
+
+7.21. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module top:
+  creating $macc model for $add$src/top.sv:217$387 ($add).
+  creating $macc model for $flatten\LED_matrix.$add$src/ws2812b.sv:38$404 ($add).
+  creating $macc model for $flatten\display_controller_inst.$add$src/display_controller.sv:82$429 ($add).
+  creating $macc model for $flatten\display_controller_inst.$add$src/display_controller.sv:89$432 ($add).
+  creating $macc model for $flatten\display_controller_inst.$add$src/display_controller.sv:98$435 ($add).
+  creating $macc model for $flatten\game_controller_inst.$add$src/game_controller.sv:79$459 ($add).
+  creating $macc model for $flatten\game_controller_inst.$add$src/game_controller.sv:82$460 ($add).
+  creating $macc model for $flatten\game_controller_inst.$add$src/game_controller.sv:84$461 ($add).
+  creating $macc model for $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:108$662 ($add).
+  creating $macc model for $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$563 ($add).
+  creating $macc model for $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$566 ($add).
+  creating $macc model for $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$568 ($add).
+  creating $macc model for $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$570 ($add).
+  creating $macc model for $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$574 ($add).
+  creating $macc model for $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$578 ($add).
+  creating $macc model for $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$582 ($add).
+  creating $macc model for $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$586 ($add).
+  creating $macc model for $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:74$546 ($add).
+  creating $macc model for $flatten\game_controller_inst.\game_processor.$sub$src/game_processor.sv:73$560 ($sub).
+  creating $macc model for $flatten\game_controller_inst.\game_processor.$sub$src/game_processor.sv:74$543 ($sub).
+  merging $macc model for $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$582 into $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$586.
+  merging $macc model for $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$578 into $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$586.
+  merging $macc model for $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$574 into $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$586.
+  merging $macc model for $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$570 into $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$586.
+  merging $macc model for $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$568 into $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$586.
+  merging $macc model for $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$566 into $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$586.
+  creating $alu model for $macc $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:74$546.
+  creating $alu model for $macc $flatten\game_controller_inst.\game_processor.$sub$src/game_processor.sv:73$560.
+  creating $alu model for $macc $flatten\game_controller_inst.\game_processor.$sub$src/game_processor.sv:74$543.
+  creating $alu model for $macc $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$563.
+  creating $alu model for $macc $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:108$662.
+  creating $alu model for $macc $flatten\game_controller_inst.$add$src/game_controller.sv:84$461.
+  creating $alu model for $macc $flatten\game_controller_inst.$add$src/game_controller.sv:82$460.
+  creating $alu model for $macc $flatten\game_controller_inst.$add$src/game_controller.sv:79$459.
+  creating $alu model for $macc $flatten\display_controller_inst.$add$src/display_controller.sv:98$435.
+  creating $alu model for $macc $flatten\display_controller_inst.$add$src/display_controller.sv:89$432.
+  creating $alu model for $macc $flatten\display_controller_inst.$add$src/display_controller.sv:82$429.
+  creating $alu model for $macc $flatten\LED_matrix.$add$src/ws2812b.sv:38$404.
+  creating $alu model for $macc $add$src/top.sv:217$387.
+  creating $macc cell for $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$586: $auto$alumacc.cc:365:replace_macc$1306
+  creating $alu model for $flatten\game_controller_inst.\game_processor.$gt$src/game_processor.sv:90$633 ($gt): new $alu
+  creating $alu model for $flatten\game_controller_inst.\game_processor.$lt$src/game_processor.sv:90$632 ($lt): new $alu
+  creating $alu model for $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:95$645 ($eq): merged with $flatten\game_controller_inst.\game_processor.$gt$src/game_processor.sv:90$633.
+  creating $alu cell for $flatten\game_controller_inst.\game_processor.$lt$src/game_processor.sv:90$632: $auto$alumacc.cc:495:replace_alu$1309
+  creating $alu cell for $flatten\game_controller_inst.\game_processor.$gt$src/game_processor.sv:90$633, $flatten\game_controller_inst.\game_processor.$eq$src/game_processor.sv:95$645: $auto$alumacc.cc:495:replace_alu$1314
+  creating $alu cell for $add$src/top.sv:217$387: $auto$alumacc.cc:495:replace_alu$1325
+  creating $alu cell for $flatten\LED_matrix.$add$src/ws2812b.sv:38$404: $auto$alumacc.cc:495:replace_alu$1328
+  creating $alu cell for $flatten\display_controller_inst.$add$src/display_controller.sv:82$429: $auto$alumacc.cc:495:replace_alu$1331
+  creating $alu cell for $flatten\display_controller_inst.$add$src/display_controller.sv:89$432: $auto$alumacc.cc:495:replace_alu$1334
+  creating $alu cell for $flatten\display_controller_inst.$add$src/display_controller.sv:98$435: $auto$alumacc.cc:495:replace_alu$1337
+  creating $alu cell for $flatten\game_controller_inst.$add$src/game_controller.sv:79$459: $auto$alumacc.cc:495:replace_alu$1340
+  creating $alu cell for $flatten\game_controller_inst.$add$src/game_controller.sv:82$460: $auto$alumacc.cc:495:replace_alu$1343
+  creating $alu cell for $flatten\game_controller_inst.$add$src/game_controller.sv:84$461: $auto$alumacc.cc:495:replace_alu$1346
+  creating $alu cell for $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:108$662: $auto$alumacc.cc:495:replace_alu$1349
+  creating $alu cell for $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:73$563: $auto$alumacc.cc:495:replace_alu$1352
+  creating $alu cell for $flatten\game_controller_inst.\game_processor.$sub$src/game_processor.sv:74$543: $auto$alumacc.cc:495:replace_alu$1355
+  creating $alu cell for $flatten\game_controller_inst.\game_processor.$sub$src/game_processor.sv:73$560: $auto$alumacc.cc:495:replace_alu$1358
+  creating $alu cell for $flatten\game_controller_inst.\game_processor.$add$src/game_processor.sv:74$546: $auto$alumacc.cc:495:replace_alu$1361
+  created 15 $alu and 1 $macc cells.
+
+7.22. Executing OPT pass (performing simple optimizations).
+
+7.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+7.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Removed a total of 0 cells.
+
+7.22.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~119 debug messages>
+
+7.22.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+7.22.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+7.22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 6 unused cells and 11 unused wires.
+<suppressed ~7 debug messages>
+
+7.22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+7.22.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+7.22.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~119 debug messages>
+
+7.22.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+7.22.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Removed a total of 0 cells.
+
+7.22.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.22.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+7.22.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+7.22.16. Finished OPT passes. (There is nothing left to do.)
+
+7.23. Executing MEMORY pass.
+
+7.23.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+7.23.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+7.23.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+  Analyzing top.game_controller_inst.game_processor.game_state write port 0.
+  Analyzing top.game_controller_inst.game_processor.next_game_state write port 0.
+  Analyzing top.game_controller_inst.game_processor.next_game_state write port 1.
+  Analyzing top.game_controller_inst.game_processor.next_game_state write port 2.
+  Analyzing top.game_controller_inst.game_processor.next_game_state write port 3.
+  Analyzing top.game_controller_inst.game_state write port 0.
+  Analyzing top.game_controller_inst.game_state write port 1.
+  Analyzing top.memory_inst.mem write port 0.
+
+7.23.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+7.23.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+Checking read port `\game_controller_inst.game_processor.game_state'[0] in module `\top': no output FF found.
+Checking read port `\game_controller_inst.game_processor.game_state'[1] in module `\top': no output FF found.
+Checking read port `\game_controller_inst.game_processor.game_state'[2] in module `\top': no output FF found.
+Checking read port `\game_controller_inst.game_processor.next_game_state'[0] in module `\top': no output FF found.
+Checking read port `\game_controller_inst.game_state'[0] in module `\top': no output FF found.
+Checking read port `\game_controller_inst.game_state'[1] in module `\top': no output FF found.
+Checking read port `\memory_inst.mem'[0] in module `\top': merging output FF to cell.
+    Write port 0: non-transparent.
+Checking read port address `\game_controller_inst.game_processor.game_state'[0] in module `\top': no address FF found.
+Checking read port address `\game_controller_inst.game_processor.game_state'[1] in module `\top': no address FF found.
+Checking read port address `\game_controller_inst.game_processor.game_state'[2] in module `\top': address FF has fully-defined init value, not supported.
+Checking read port address `\game_controller_inst.game_processor.next_game_state'[0] in module `\top': address FF has fully-defined init value, not supported.
+Checking read port address `\game_controller_inst.game_state'[0] in module `\top': address FF has fully-defined init value, not supported.
+Checking read port address `\game_controller_inst.game_state'[1] in module `\top': address FF has fully-defined init value, not supported.
+
+7.23.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 1 unused cells and 9 unused wires.
+<suppressed ~2 debug messages>
+
+7.23.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+Consolidating read ports of memory top.game_controller_inst.game_processor.game_state by address:
+Consolidating write ports of memory top.game_controller_inst.game_processor.next_game_state by address:
+  Merging ports 0, 1 (address \game_controller_inst.game_processor.j).
+  Merging ports 0, 2 (address \game_controller_inst.game_processor.j).
+  Merging ports 0, 3 (address \game_controller_inst.game_processor.j).
+Consolidating read ports of memory top.game_controller_inst.game_state by address:
+Consolidating write ports of memory top.game_controller_inst.game_state by address:
+Consolidating write ports of memory top.game_controller_inst.game_state using sat-based resource sharing:
+  Checking group clocked with posedge \clk, width 8: ports 0, 1.
+  Common input cone for all EN signals: 4 cells.
+  Size of unconstrained SAT problem: 83 variables, 187 clauses
+  According to SAT solver sharing of port 0 with port 1 is not possible.
+
+7.23.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+7.23.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 12 unused cells and 12 unused wires.
+<suppressed ~13 debug messages>
+
+7.23.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+7.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+7.25. Executing MEMORY_LIBMAP pass (mapping memories to cells).
+using FF mapping for memory top.game_controller_inst.game_processor.game_state
+using FF mapping for memory top.game_controller_inst.game_processor.next_game_state
+using FF mapping for memory top.game_controller_inst.game_state
+mapping memory top.memory_inst.mem via $__ICE40_RAM4K_
+<suppressed ~120 debug messages>
+
+7.26. Executing TECHMAP pass (map to technology primitives).
+
+7.26.1. Executing Verilog-2005 frontend: C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/brams_map.v
+Parsing Verilog input from `C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/brams_map.v' to AST representation.
+Generating RTLIL representation for module `\$__ICE40_RAM4K_'.
+Successfully finished Verilog frontend.
+
+7.26.2. Executing Verilog-2005 frontend: C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/spram_map.v
+Parsing Verilog input from `C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/spram_map.v' to AST representation.
+Generating RTLIL representation for module `\$__ICE40_SPRAM_'.
+Successfully finished Verilog frontend.
+
+7.26.3. Continuing TECHMAP pass.
+Using template $paramod$ffaca31b0672ede3c2cfb6ac1c0f2a7512e5bb85\$__ICE40_RAM4K_ for cells of type $__ICE40_RAM4K_.
+No more expansions possible.
+<suppressed ~26 debug messages>
+
+7.27. Executing ICE40_BRAMINIT pass.
+
+7.28. Executing OPT pass (performing simple optimizations).
+
+7.28.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~72 debug messages>
+
+7.28.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Removed a total of 0 cells.
+
+7.28.3. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $auto$ff.cc:266:slice$1262 ($dffe) from module top (D = $flatten\LED_matrix.$procmux$1116_Y, Q = \LED_matrix.cycle_count, rval = 4'0000).
+Removing always-active EN on $auto$mem.cc:1146:emulate_transparency$1488 ($dffe) from module top.
+
+7.28.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 2 unused cells and 66 unused wires.
+<suppressed ~3 debug messages>
+
+7.28.5. Rerunning OPT passes. (Removed registers in this run.)
+
+7.28.6. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+7.28.7. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Removed a total of 0 cells.
+
+7.28.8. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $auto$ff.cc:266:slice$1539 ($sdffce) from module top (D = $auto$wreduce.cc:514:run$1272 [3:0], Q = \LED_matrix.cycle_count, rval = 4'0000).
+Adding SRST signal on $auto$ff.cc:266:slice$1231 ($dffe) from module top (D = $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [0], Q = \shift_reg [0], rval = 1'0).
+Setting constant 0-bit at position 4 on $auto$mem.cc:1623:emulate_read_first$1484 ($dff) from module top.
+Setting constant 0-bit at position 5 on $auto$mem.cc:1623:emulate_read_first$1484 ($dff) from module top.
+Setting constant 0-bit at position 6 on $auto$mem.cc:1623:emulate_read_first$1484 ($dff) from module top.
+Setting constant 0-bit at position 7 on $auto$mem.cc:1623:emulate_read_first$1484 ($dff) from module top.
+
+7.28.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 1 unused cells and 1 unused wires.
+<suppressed ~2 debug messages>
+
+7.28.10. Rerunning OPT passes. (Removed registers in this run.)
+
+7.28.11. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+7.28.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+7.28.13. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 0-bit at position 4 on $auto$mem.cc:1146:emulate_transparency$1488 ($dff) from module top.
+Setting constant 0-bit at position 5 on $auto$mem.cc:1146:emulate_transparency$1488 ($dff) from module top.
+Setting constant 0-bit at position 6 on $auto$mem.cc:1146:emulate_transparency$1488 ($dff) from module top.
+Setting constant 0-bit at position 7 on $auto$mem.cc:1146:emulate_transparency$1488 ($dff) from module top.
+
+7.28.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+7.28.15. Rerunning OPT passes. (Removed registers in this run.)
+
+7.28.16. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+7.28.17. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Removed a total of 0 cells.
+
+7.28.18. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.28.19. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+7.28.20. Finished fast OPT passes.
+
+7.29. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+Mapping memory \game_controller_inst.game_processor.game_state in module \top:
+  created 8 $dff cells and 0 static cells of width 8.
+  read interface: 0 $dff and 21 $mux cells.
+  write interface: 8 write mux blocks.
+Mapping memory \game_controller_inst.game_processor.next_game_state in module \top:
+  created 8 $dff cells and 0 static cells of width 8.
+  read interface: 0 $dff and 7 $mux cells.
+  write interface: 64 write mux blocks.
+Mapping memory \game_controller_inst.game_state in module \top:
+  created 8 $dff cells and 0 static cells of width 8.
+  read interface: 0 $dff and 14 $mux cells.
+  write interface: 72 write mux blocks.
+
+7.30. Executing OPT pass (performing simple optimizations).
+
+7.30.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~18 debug messages>
+
+7.30.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Removed a total of 0 cells.
+
+7.30.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~1012 debug messages>
+
+7.30.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+    Consolidated identical input bits for $mux cell $auto$share.cc:662:make_supercell$1295:
+      Old ports: A=2'00, B=2'01, Y=$auto$share.cc:659:make_supercell$1293
+      New ports: A=1'0, B=1'1, Y=$auto$share.cc:659:make_supercell$1293 [0]
+      New connections: $auto$share.cc:659:make_supercell$1293 [1] = 1'0
+    Consolidated identical input bits for $mux cell $flatten\display_controller_inst.$procmux$1083:
+      Old ports: A=2'00, B=2'10, Y=$flatten\display_controller_inst.$2\next_state[1:0]
+      New ports: A=1'0, B=1'1, Y=$flatten\display_controller_inst.$2\next_state[1:0] [1]
+      New connections: $flatten\display_controller_inst.$2\next_state[1:0] [0] = 1'0
+    Consolidated identical input bits for $mux cell $flatten\display_controller_inst.$ternary$src/display_controller.sv:75$425:
+      Old ports: A=3'100, B=3'001, Y=$flatten\display_controller_inst.$ternary$src/display_controller.sv:75$425_Y
+      New ports: A=2'10, B=2'01, Y={ $flatten\display_controller_inst.$ternary$src/display_controller.sv:75$425_Y [2] $flatten\display_controller_inst.$ternary$src/display_controller.sv:75$425_Y [0] }
+      New connections: $flatten\display_controller_inst.$ternary$src/display_controller.sv:75$425_Y [1] = 1'0
+    Consolidated identical input bits for $mux cell $flatten\game_controller_inst.$procmux$1017:
+      Old ports: A=2'11, B=2'00, Y=$flatten\game_controller_inst.$5\next_state[1:0]
+      New ports: A=1'1, B=1'0, Y=$flatten\game_controller_inst.$5\next_state[1:0] [0]
+      New connections: $flatten\game_controller_inst.$5\next_state[1:0] [1] = $flatten\game_controller_inst.$5\next_state[1:0] [0]
+    Consolidated identical input bits for $mux cell $flatten\game_controller_inst.$ternary$src/game_controller.sv:74$453:
+      Old ports: A=4'0000, B=4'1111, Y=\memory_inst.data_in [3:0]
+      New ports: A=1'0, B=1'1, Y=\memory_inst.data_in [0]
+      New connections: \memory_inst.data_in [3:1] = { \memory_inst.data_in [0] \memory_inst.data_in [0] \memory_inst.data_in [0] }
+    Consolidated identical input bits for $mux cell $flatten\game_controller_inst.\game_processor.$procmux$947:
+      Old ports: A=2'11, B=2'00, Y=$flatten\game_controller_inst.\game_processor.$5\next_state[1:0]
+      New ports: A=1'1, B=1'0, Y=$flatten\game_controller_inst.\game_processor.$5\next_state[1:0] [0]
+      New connections: $flatten\game_controller_inst.\game_processor.$5\next_state[1:0] [1] = $flatten\game_controller_inst.\game_processor.$5\next_state[1:0] [0]
+    Consolidated identical input bits for $pmux cell $procmux$1138:
+      Old ports: A=24'000000000000000000000000, B=144'000000001111111100000000111111111111111100000000111111110000000000000000111111110000000011111111000000000000000011111111000000001111111111111111, Y=$2\get_color$func$src/top.sv:245$381.$result[23:0]$395
+      New ports: A=3'000, B=18'010110100101001011, Y={ $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [16] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [8] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [0] }
+      New connections: { $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [23:17] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [15:9] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [7:1] } = { $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [16] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [16] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [16] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [16] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [16] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [16] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [16] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [8] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [8] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [8] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [8] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [8] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [8] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [8] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [0] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [0] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [0] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [0] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [0] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [0] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [0] }
+  Optimizing cells in module \top.
+    Consolidated identical input bits for $mux cell $procmux$1148:
+      Old ports: A=24'000000000000000000000000, B=$2\get_color$func$src/top.sv:245$381.$result[23:0]$395, Y=\pixel_color
+      New ports: A=3'000, B={ $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [16] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [8] $2\get_color$func$src/top.sv:245$381.$result[23:0]$395 [0] }, Y={ \pixel_color [16] \pixel_color [8] \pixel_color [0] }
+      New connections: { \pixel_color [23:17] \pixel_color [15:9] \pixel_color [7:1] } = { \pixel_color [16] \pixel_color [16] \pixel_color [16] \pixel_color [16] \pixel_color [16] \pixel_color [16] \pixel_color [16] \pixel_color [8] \pixel_color [8] \pixel_color [8] \pixel_color [8] \pixel_color [8] \pixel_color [8] \pixel_color [8] \pixel_color [0] \pixel_color [0] \pixel_color [0] \pixel_color [0] \pixel_color [0] \pixel_color [0] \pixel_color [0] }
+  Optimizing cells in module \top.
+Performed a total of 8 changes.
+
+7.30.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Removed a total of 0 cells.
+
+7.30.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.30.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 81 unused wires.
+<suppressed ~1 debug messages>
+
+7.30.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+7.30.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+7.30.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~1012 debug messages>
+
+7.30.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+7.30.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Removed a total of 0 cells.
+
+7.30.13. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $memory\game_controller_inst.game_state[7]$2041 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[7][1][0]$y$2380, Q = \game_controller_inst.game_state[7] [0]).
+Adding EN signal on $memory\game_controller_inst.game_state[7]$2041 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[7][1][7]$y$2408, Q = \game_controller_inst.game_state[7] [7]).
+Adding EN signal on $memory\game_controller_inst.game_state[7]$2041 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[7][1][6]$y$2404, Q = \game_controller_inst.game_state[7] [6]).
+Adding EN signal on $memory\game_controller_inst.game_state[7]$2041 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[7][1][5]$y$2400, Q = \game_controller_inst.game_state[7] [5]).
+Adding EN signal on $memory\game_controller_inst.game_state[7]$2041 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[7][1][4]$y$2396, Q = \game_controller_inst.game_state[7] [4]).
+Adding EN signal on $memory\game_controller_inst.game_state[7]$2041 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[7][1][3]$y$2392, Q = \game_controller_inst.game_state[7] [3]).
+Adding EN signal on $memory\game_controller_inst.game_state[7]$2041 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[7][1][2]$y$2388, Q = \game_controller_inst.game_state[7] [2]).
+Adding EN signal on $memory\game_controller_inst.game_state[7]$2041 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[7][1][1]$y$2384, Q = \game_controller_inst.game_state[7] [1]).
+Adding EN signal on $memory\game_controller_inst.game_state[6]$2039 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[6][1][7]$y$2370, Q = \game_controller_inst.game_state[6] [7]).
+Adding EN signal on $memory\game_controller_inst.game_state[6]$2039 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[6][1][6]$y$2366, Q = \game_controller_inst.game_state[6] [6]).
+Adding EN signal on $memory\game_controller_inst.game_state[6]$2039 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[6][1][5]$y$2362, Q = \game_controller_inst.game_state[6] [5]).
+Adding EN signal on $memory\game_controller_inst.game_state[6]$2039 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[6][1][4]$y$2358, Q = \game_controller_inst.game_state[6] [4]).
+Adding EN signal on $memory\game_controller_inst.game_state[6]$2039 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[6][1][3]$y$2354, Q = \game_controller_inst.game_state[6] [3]).
+Adding EN signal on $memory\game_controller_inst.game_state[6]$2039 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[6][1][2]$y$2350, Q = \game_controller_inst.game_state[6] [2]).
+Adding EN signal on $memory\game_controller_inst.game_state[6]$2039 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[6][1][1]$y$2346, Q = \game_controller_inst.game_state[6] [1]).
+Adding EN signal on $memory\game_controller_inst.game_state[6]$2039 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[6][1][0]$y$2342, Q = \game_controller_inst.game_state[6] [0]).
+Adding EN signal on $memory\game_controller_inst.game_state[5]$2037 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[5][1][0]$y$2302, Q = \game_controller_inst.game_state[5] [0]).
+Adding EN signal on $memory\game_controller_inst.game_state[5]$2037 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[5][1][7]$y$2330, Q = \game_controller_inst.game_state[5] [7]).
+Adding EN signal on $memory\game_controller_inst.game_state[5]$2037 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[5][1][6]$y$2326, Q = \game_controller_inst.game_state[5] [6]).
+Adding EN signal on $memory\game_controller_inst.game_state[5]$2037 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[5][1][5]$y$2322, Q = \game_controller_inst.game_state[5] [5]).
+Adding EN signal on $memory\game_controller_inst.game_state[5]$2037 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[5][1][4]$y$2318, Q = \game_controller_inst.game_state[5] [4]).
+Adding EN signal on $memory\game_controller_inst.game_state[5]$2037 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[5][1][3]$y$2314, Q = \game_controller_inst.game_state[5] [3]).
+Adding EN signal on $memory\game_controller_inst.game_state[5]$2037 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[5][1][2]$y$2310, Q = \game_controller_inst.game_state[5] [2]).
+Adding EN signal on $memory\game_controller_inst.game_state[5]$2037 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[5][1][1]$y$2306, Q = \game_controller_inst.game_state[5] [1]).
+Adding EN signal on $memory\game_controller_inst.game_state[4]$2035 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[4][1][3]$y$2276, Q = \game_controller_inst.game_state[4] [3]).
+Adding EN signal on $memory\game_controller_inst.game_state[4]$2035 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[4][1][2]$y$2272, Q = \game_controller_inst.game_state[4] [2]).
+Adding EN signal on $memory\game_controller_inst.game_state[4]$2035 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[4][1][1]$y$2268, Q = \game_controller_inst.game_state[4] [1]).
+Adding EN signal on $memory\game_controller_inst.game_state[4]$2035 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[4][1][0]$y$2264, Q = \game_controller_inst.game_state[4] [0]).
+Adding EN signal on $memory\game_controller_inst.game_state[4]$2035 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[4][1][7]$y$2292, Q = \game_controller_inst.game_state[4] [7]).
+Adding EN signal on $memory\game_controller_inst.game_state[4]$2035 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[4][1][6]$y$2288, Q = \game_controller_inst.game_state[4] [6]).
+Adding EN signal on $memory\game_controller_inst.game_state[4]$2035 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[4][1][5]$y$2284, Q = \game_controller_inst.game_state[4] [5]).
+Adding EN signal on $memory\game_controller_inst.game_state[4]$2035 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[4][1][4]$y$2280, Q = \game_controller_inst.game_state[4] [4]).
+Adding EN signal on $memory\game_controller_inst.game_state[3]$2033 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[3][1][7]$y$2250, Q = \game_controller_inst.game_state[3] [7]).
+Adding EN signal on $memory\game_controller_inst.game_state[3]$2033 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[3][1][6]$y$2246, Q = \game_controller_inst.game_state[3] [6]).
+Adding EN signal on $memory\game_controller_inst.game_state[3]$2033 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[3][1][5]$y$2242, Q = \game_controller_inst.game_state[3] [5]).
+Adding EN signal on $memory\game_controller_inst.game_state[3]$2033 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[3][1][4]$y$2238, Q = \game_controller_inst.game_state[3] [4]).
+Adding EN signal on $memory\game_controller_inst.game_state[3]$2033 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[3][1][3]$y$2234, Q = \game_controller_inst.game_state[3] [3]).
+Adding EN signal on $memory\game_controller_inst.game_state[3]$2033 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[3][1][2]$y$2230, Q = \game_controller_inst.game_state[3] [2]).
+Adding EN signal on $memory\game_controller_inst.game_state[3]$2033 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[3][1][1]$y$2226, Q = \game_controller_inst.game_state[3] [1]).
+Adding EN signal on $memory\game_controller_inst.game_state[3]$2033 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[3][1][0]$y$2222, Q = \game_controller_inst.game_state[3] [0]).
+Adding EN signal on $memory\game_controller_inst.game_state[2]$2031 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[2][1][5]$y$2204, Q = \game_controller_inst.game_state[2] [5]).
+Adding EN signal on $memory\game_controller_inst.game_state[2]$2031 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[2][1][7]$y$2212, Q = \game_controller_inst.game_state[2] [7]).
+Adding EN signal on $memory\game_controller_inst.game_state[2]$2031 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[2][1][6]$y$2208, Q = \game_controller_inst.game_state[2] [6]).
+Adding EN signal on $memory\game_controller_inst.game_state[2]$2031 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[2][1][4]$y$2200, Q = \game_controller_inst.game_state[2] [4]).
+Adding EN signal on $memory\game_controller_inst.game_state[2]$2031 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[2][1][3]$y$2196, Q = \game_controller_inst.game_state[2] [3]).
+Adding EN signal on $memory\game_controller_inst.game_state[2]$2031 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[2][1][2]$y$2192, Q = \game_controller_inst.game_state[2] [2]).
+Adding EN signal on $memory\game_controller_inst.game_state[2]$2031 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[2][1][1]$y$2188, Q = \game_controller_inst.game_state[2] [1]).
+Adding EN signal on $memory\game_controller_inst.game_state[2]$2031 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[2][1][0]$y$2184, Q = \game_controller_inst.game_state[2] [0]).
+Adding EN signal on $memory\game_controller_inst.game_state[1]$2029 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[1][1][5]$y$2162, Q = \game_controller_inst.game_state[1] [5]).
+Adding EN signal on $memory\game_controller_inst.game_state[1]$2029 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[1][1][4]$y$2158, Q = \game_controller_inst.game_state[1] [4]).
+Adding EN signal on $memory\game_controller_inst.game_state[1]$2029 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[1][1][3]$y$2154, Q = \game_controller_inst.game_state[1] [3]).
+Adding EN signal on $memory\game_controller_inst.game_state[1]$2029 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[1][1][2]$y$2150, Q = \game_controller_inst.game_state[1] [2]).
+Adding EN signal on $memory\game_controller_inst.game_state[1]$2029 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[1][1][1]$y$2146, Q = \game_controller_inst.game_state[1] [1]).
+Adding EN signal on $memory\game_controller_inst.game_state[1]$2029 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[1][1][0]$y$2142, Q = \game_controller_inst.game_state[1] [0]).
+Adding EN signal on $memory\game_controller_inst.game_state[1]$2029 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[1][1][7]$y$2170, Q = \game_controller_inst.game_state[1] [7]).
+Adding EN signal on $memory\game_controller_inst.game_state[1]$2029 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[1][1][6]$y$2166, Q = \game_controller_inst.game_state[1] [6]).
+Adding EN signal on $memory\game_controller_inst.game_state[0]$2027 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[0][1][7]$y$2130, Q = \game_controller_inst.game_state[0] [7]).
+Adding EN signal on $memory\game_controller_inst.game_state[0]$2027 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[0][1][6]$y$2126, Q = \game_controller_inst.game_state[0] [6]).
+Adding EN signal on $memory\game_controller_inst.game_state[0]$2027 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[0][1][5]$y$2122, Q = \game_controller_inst.game_state[0] [5]).
+Adding EN signal on $memory\game_controller_inst.game_state[0]$2027 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[0][1][4]$y$2118, Q = \game_controller_inst.game_state[0] [4]).
+Adding EN signal on $memory\game_controller_inst.game_state[0]$2027 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[0][1][3]$y$2114, Q = \game_controller_inst.game_state[0] [3]).
+Adding EN signal on $memory\game_controller_inst.game_state[0]$2027 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[0][1][2]$y$2110, Q = \game_controller_inst.game_state[0] [2]).
+Adding EN signal on $memory\game_controller_inst.game_state[0]$2027 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[0][1][1]$y$2106, Q = \game_controller_inst.game_state[0] [1]).
+Adding EN signal on $memory\game_controller_inst.game_state[0]$2027 ($dff) from module top (D = $memory\game_controller_inst.game_state$wrmux[0][1][0]$y$2102, Q = \game_controller_inst.game_state[0] [0]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[7]$1712 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1414, Q = \game_controller_inst.game_processor.next_game_state[7] [7]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[7]$1712 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1410, Q = \game_controller_inst.game_processor.next_game_state[7] [6]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[7]$1712 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1406, Q = \game_controller_inst.game_processor.next_game_state[7] [5]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[7]$1712 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1402, Q = \game_controller_inst.game_processor.next_game_state[7] [4]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[7]$1712 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1398, Q = \game_controller_inst.game_processor.next_game_state[7] [3]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[7]$1712 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1394, Q = \game_controller_inst.game_processor.next_game_state[7] [2]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[7]$1712 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1390, Q = \game_controller_inst.game_processor.next_game_state[7] [1]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[7]$1712 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1386, Q = \game_controller_inst.game_processor.next_game_state[7] [0]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[6]$1710 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1414, Q = \game_controller_inst.game_processor.next_game_state[6] [7]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[6]$1710 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1410, Q = \game_controller_inst.game_processor.next_game_state[6] [6]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[6]$1710 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1406, Q = \game_controller_inst.game_processor.next_game_state[6] [5]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[6]$1710 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1402, Q = \game_controller_inst.game_processor.next_game_state[6] [4]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[6]$1710 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1398, Q = \game_controller_inst.game_processor.next_game_state[6] [3]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[6]$1710 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1394, Q = \game_controller_inst.game_processor.next_game_state[6] [2]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[6]$1710 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1390, Q = \game_controller_inst.game_processor.next_game_state[6] [1]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[6]$1710 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1386, Q = \game_controller_inst.game_processor.next_game_state[6] [0]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[5]$1708 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1414, Q = \game_controller_inst.game_processor.next_game_state[5] [7]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[5]$1708 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1410, Q = \game_controller_inst.game_processor.next_game_state[5] [6]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[5]$1708 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1406, Q = \game_controller_inst.game_processor.next_game_state[5] [5]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[5]$1708 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1402, Q = \game_controller_inst.game_processor.next_game_state[5] [4]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[5]$1708 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1398, Q = \game_controller_inst.game_processor.next_game_state[5] [3]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[5]$1708 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1394, Q = \game_controller_inst.game_processor.next_game_state[5] [2]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[5]$1708 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1390, Q = \game_controller_inst.game_processor.next_game_state[5] [1]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[5]$1708 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1386, Q = \game_controller_inst.game_processor.next_game_state[5] [0]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[4]$1706 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1414, Q = \game_controller_inst.game_processor.next_game_state[4] [7]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[4]$1706 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1410, Q = \game_controller_inst.game_processor.next_game_state[4] [6]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[4]$1706 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1406, Q = \game_controller_inst.game_processor.next_game_state[4] [5]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[4]$1706 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1402, Q = \game_controller_inst.game_processor.next_game_state[4] [4]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[4]$1706 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1398, Q = \game_controller_inst.game_processor.next_game_state[4] [3]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[4]$1706 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1394, Q = \game_controller_inst.game_processor.next_game_state[4] [2]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[4]$1706 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1390, Q = \game_controller_inst.game_processor.next_game_state[4] [1]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[4]$1706 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1386, Q = \game_controller_inst.game_processor.next_game_state[4] [0]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[3]$1704 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1414, Q = \game_controller_inst.game_processor.next_game_state[3] [7]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[3]$1704 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1410, Q = \game_controller_inst.game_processor.next_game_state[3] [6]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[3]$1704 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1406, Q = \game_controller_inst.game_processor.next_game_state[3] [5]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[3]$1704 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1402, Q = \game_controller_inst.game_processor.next_game_state[3] [4]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[3]$1704 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1398, Q = \game_controller_inst.game_processor.next_game_state[3] [3]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[3]$1704 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1394, Q = \game_controller_inst.game_processor.next_game_state[3] [2]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[3]$1704 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1390, Q = \game_controller_inst.game_processor.next_game_state[3] [1]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[3]$1704 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1386, Q = \game_controller_inst.game_processor.next_game_state[3] [0]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[2]$1702 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1414, Q = \game_controller_inst.game_processor.next_game_state[2] [7]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[2]$1702 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1410, Q = \game_controller_inst.game_processor.next_game_state[2] [6]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[2]$1702 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1406, Q = \game_controller_inst.game_processor.next_game_state[2] [5]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[2]$1702 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1402, Q = \game_controller_inst.game_processor.next_game_state[2] [4]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[2]$1702 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1398, Q = \game_controller_inst.game_processor.next_game_state[2] [3]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[2]$1702 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1394, Q = \game_controller_inst.game_processor.next_game_state[2] [2]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[2]$1702 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1390, Q = \game_controller_inst.game_processor.next_game_state[2] [1]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[2]$1702 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1386, Q = \game_controller_inst.game_processor.next_game_state[2] [0]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[1]$1700 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1414, Q = \game_controller_inst.game_processor.next_game_state[1] [7]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[1]$1700 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1410, Q = \game_controller_inst.game_processor.next_game_state[1] [6]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[1]$1700 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1406, Q = \game_controller_inst.game_processor.next_game_state[1] [5]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[1]$1700 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1402, Q = \game_controller_inst.game_processor.next_game_state[1] [4]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[1]$1700 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1398, Q = \game_controller_inst.game_processor.next_game_state[1] [3]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[1]$1700 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1394, Q = \game_controller_inst.game_processor.next_game_state[1] [2]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[1]$1700 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1390, Q = \game_controller_inst.game_processor.next_game_state[1] [1]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[1]$1700 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1386, Q = \game_controller_inst.game_processor.next_game_state[1] [0]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[0]$1698 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1386, Q = \game_controller_inst.game_processor.next_game_state[0] [0]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[0]$1698 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1398, Q = \game_controller_inst.game_processor.next_game_state[0] [3]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[0]$1698 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1390, Q = \game_controller_inst.game_processor.next_game_state[0] [1]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[0]$1698 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1394, Q = \game_controller_inst.game_processor.next_game_state[0] [2]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[0]$1698 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1402, Q = \game_controller_inst.game_processor.next_game_state[0] [4]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[0]$1698 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1406, Q = \game_controller_inst.game_processor.next_game_state[0] [5]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[0]$1698 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1410, Q = \game_controller_inst.game_processor.next_game_state[0] [6]).
+Adding EN signal on $memory\game_controller_inst.game_processor.next_game_state[0]$1698 ($dff) from module top (D = $auto$rtlil.cc:3094:Mux$1414, Q = \game_controller_inst.game_processor.next_game_state[0] [7]).
+Adding EN signal on $memory\game_controller_inst.game_processor.game_state[7]$1565 ($dff) from module top (D = \game_controller_inst.game_processor.game_state_bus, Q = \game_controller_inst.game_processor.game_state[7]).
+Adding EN signal on $memory\game_controller_inst.game_processor.game_state[6]$1563 ($dff) from module top (D = \game_controller_inst.game_processor.game_state_bus, Q = \game_controller_inst.game_processor.game_state[6]).
+Adding EN signal on $memory\game_controller_inst.game_processor.game_state[5]$1561 ($dff) from module top (D = \game_controller_inst.game_processor.game_state_bus, Q = \game_controller_inst.game_processor.game_state[5]).
+Adding EN signal on $memory\game_controller_inst.game_processor.game_state[4]$1559 ($dff) from module top (D = \game_controller_inst.game_processor.game_state_bus, Q = \game_controller_inst.game_processor.game_state[4]).
+Adding EN signal on $memory\game_controller_inst.game_processor.game_state[3]$1557 ($dff) from module top (D = \game_controller_inst.game_processor.game_state_bus, Q = \game_controller_inst.game_processor.game_state[3]).
+Adding EN signal on $memory\game_controller_inst.game_processor.game_state[2]$1555 ($dff) from module top (D = \game_controller_inst.game_processor.game_state_bus, Q = \game_controller_inst.game_processor.game_state[2]).
+Adding EN signal on $memory\game_controller_inst.game_processor.game_state[1]$1553 ($dff) from module top (D = \game_controller_inst.game_processor.game_state_bus, Q = \game_controller_inst.game_processor.game_state[1]).
+Adding EN signal on $memory\game_controller_inst.game_processor.game_state[0]$1551 ($dff) from module top (D = \game_controller_inst.game_processor.game_state_bus, Q = \game_controller_inst.game_processor.game_state[0]).
+
+7.30.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 72 unused cells and 72 unused wires.
+<suppressed ~73 debug messages>
+
+7.30.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~64 debug messages>
+
+7.30.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+7.30.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~812 debug messages>
+
+7.30.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+7.30.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Removed a total of 0 cells.
+
+7.30.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.30.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+7.30.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+7.30.23. Finished OPT passes. (There is nothing left to do.)
+
+7.31. Executing ICE40_WRAPCARRY pass (wrap carries).
+
+7.32. Executing TECHMAP pass (map to technology primitives).
+
+7.32.1. Executing Verilog-2005 frontend: C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/techmap.v
+Parsing Verilog input from `C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+7.32.2. Executing Verilog-2005 frontend: C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/arith_map.v
+Parsing Verilog input from `C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/arith_map.v' to AST representation.
+Generating RTLIL representation for module `\_80_ice40_alu'.
+Successfully finished Verilog frontend.
+
+7.32.3. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $logic_and.
+Using template $paramod$32a7b7b86c07519b7537abc18e96f0331f97914d\_80_ice40_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $dffe.
+Using template $paramod$57f63e8a3282e053be0430389b09fa050ac7dca0\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $sdffce.
+Using extmapper simplemap for cells of type $dff.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$constmap:6c4adaa530ccba0f527b0f869231f6c59c747843$paramod$bc0ada8317992808a26d9434f659d5d0f7acd7e1\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using extmapper simplemap for cells of type $ne.
+Using template $paramod$b8c0a997bce700f23568a5ada79cc6781d1f5ca0\_80_ice40_alu for cells of type $alu.
+Using template $paramod$3ef7d3dd227da7627a99c5e5a6a4deb817573e39\_80_ice40_alu for cells of type $alu.
+Using template $paramod$constmap:de64642e95807af510ec2f372d99917387e547b5$paramod$2cd5a0fc12c713b111b124c014c3805512a5d620\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod$constmap:ee5af906ae0d3d414c6a0471604c553ef70c8e09$paramod$92adee9538f2381d8e5006822c900eb986d754e8\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod$eae5c6d909a05153739c7821f34da2cbc0422532\_80_ice40_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $logic_or.
+Using template $paramod$constmap:1b6115d36d46c0296d0024e3e3623593810ba834$paramod$3b3a66a7766bf28794ddcd35314b025da1fe57c8\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using extmapper simplemap for cells of type $reduce_or.
+Using template $paramod$97565c3687be688407d1272a293bd9d0ae6852dc\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $lut.
+Using extmapper maccmap for cells of type $macc_v2.
+  add $flatten\game_controller_inst.\game_processor.$shiftx$src/game_processor.sv:73$562_Y (1 bits, unsigned)
+  add $flatten\game_controller_inst.\game_processor.$shiftx$src/game_processor.sv:76$585_Y (1 bits, unsigned)
+  add $flatten\game_controller_inst.\game_processor.$shiftx$src/game_processor.sv:76$581_Y (1 bits, unsigned)
+  add $flatten\game_controller_inst.\game_processor.$shiftx$src/game_processor.sv:75$577_Y (1 bits, unsigned)
+  add $flatten\game_controller_inst.\game_processor.$shiftx$src/game_processor.sv:75$573_Y (1 bits, unsigned)
+  add $flatten\game_controller_inst.\game_processor.$shiftx$src/game_processor.sv:74$569_Y (1 bits, unsigned)
+  add $flatten\game_controller_inst.\game_processor.$shiftx$src/game_processor.sv:74$567_Y (1 bits, unsigned)
+  add $flatten\game_controller_inst.\game_processor.$shiftx$src/game_processor.sv:73$565_Y (1 bits, unsigned)
+  packed 3 (3) bits / 3 words into adder tree
+Analyzing pattern of constant bits for this cell:
+Creating constmapped module `$paramod$constmap:f062eb9b59fe112e8a37f22ba8867a126e0dc845$paramod$3b3a66a7766bf28794ddcd35314b025da1fe57c8\_90_shift_ops_shr_shl_sshl_sshr'.
+
+7.32.36. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$constmap:f062eb9b59fe112e8a37f22ba8867a126e0dc845$paramod$3b3a66a7766bf28794ddcd35314b025da1fe57c8\_90_shift_ops_shr_shl_sshl_sshr..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~1412 debug messages>
+
+7.32.37. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$constmap:f062eb9b59fe112e8a37f22ba8867a126e0dc845$paramod$3b3a66a7766bf28794ddcd35314b025da1fe57c8\_90_shift_ops_shr_shl_sshl_sshr.
+<suppressed ~35 debug messages>
+Removed 0 unused cells and 8 unused wires.
+Using template $paramod$constmap:f062eb9b59fe112e8a37f22ba8867a126e0dc845$paramod$3b3a66a7766bf28794ddcd35314b025da1fe57c8\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using template $paramod$32efbfac1c4dc57230cf86180788fdfd12e3b511\_80_ice40_alu for cells of type $alu.
+Using template $paramod$521ce43182eecb9f60c72393a788160d2c356bf5\_90_pmux for cells of type $pmux.
+Using template $paramod$85df5dc01c7df96a7d8e5f1fdf76ce9ac452af63\_90_pmux for cells of type $pmux.
+Using template $paramod$8742280fdebca84e1c87f2a86ed84f62d558f4cc\_80_ice40_alu for cells of type $alu.
+Using template $paramod$c6885379b74fbbf6906b35106e386e521d86cbb2\_80_ice40_alu for cells of type $alu.
+Using template $paramod$53700bbee849b2010ad0b60a61ccd204a10e24ca\_80_ice40_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $pos.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000001 for cells of type $fa.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod$b18e16801adf491a64caa0542270798e5d4ac6b6\_80_ice40_alu for cells of type $alu.
+No more expansions possible.
+<suppressed ~420 debug messages>
+
+7.33. Executing OPT pass (performing simple optimizations).
+
+7.33.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~670 debug messages>
+
+7.33.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+<suppressed ~339 debug messages>
+Removed a total of 113 cells.
+
+7.33.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.33.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 197 unused cells and 683 unused wires.
+<suppressed ~204 debug messages>
+
+7.33.5. Finished fast OPT passes.
+
+7.34. Executing ICE40_OPT pass (performing simple optimizations).
+
+7.34.1. Running ICE40 specific optimizations.
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:495:replace_alu$1309.slice[0].carry: CO=\game_controller_inst.game_processor.total [1]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:495:replace_alu$1314.slice[0].carry: CO=\game_controller_inst.game_processor.total [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:495:replace_alu$1325.slice[0].carry: CO=\color_state [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:495:replace_alu$1328.slice[0].carry: CO=\LED_matrix.cycle_count [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:495:replace_alu$1331.slice[0].carry: CO=\display_controller_inst.pixel_counter [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:495:replace_alu$1334.slice[0].carry: CO=\display_controller_inst.transmit_counter [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:495:replace_alu$1337.slice[0].carry: CO=\display_controller_inst.idle_counter [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:495:replace_alu$1340.slice[0].carry: CO=\game_controller_inst.j [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:495:replace_alu$1343.slice[0].carry: CO=\game_controller_inst.i [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:495:replace_alu$1346.slice[0].carry: CO=\game_controller_inst.memory_address [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:495:replace_alu$1349.slice[0].carry: CO=\game_controller_inst.game_processor.address [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:495:replace_alu$1352.slice[0].carry: CO=\game_controller_inst.game_processor.i [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:495:replace_alu$1355.slice[0].carry: CO=\game_controller_inst.game_processor.j [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:495:replace_alu$1358.slice[0].carry: CO=\game_controller_inst.game_processor.i [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:495:replace_alu$1361.slice[0].carry: CO=\game_controller_inst.game_processor.j [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$maccmap.cc:240:synth$4299.slice[3].carry: CO=1'0
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$maccmap.cc:240:synth$4299.slice[4].carry: CO=1'0
+
+7.34.2. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~64 debug messages>
+
+7.34.3. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Removed a total of 0 cells.
+
+7.34.4. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $auto$ff.cc:266:slice$4227 ($_SDFF_PP0_) from module top (D = $flatten\display_controller_inst.$procmux$1057.Y_B [2], Q = \display_controller_inst.transmit_phase [2], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:266:slice$4226 ($_SDFF_PP0_) from module top (D = $flatten\display_controller_inst.$procmux$1057.B_AND_S [7], Q = \display_controller_inst.transmit_phase [1], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:266:slice$4225 ($_SDFF_PP1_) from module top (D = $flatten\display_controller_inst.$procmux$1057.B_AND_S [0], Q = \display_controller_inst.transmit_phase [0], rval = 1'1).
+Adding SRST signal on $auto$ff.cc:266:slice$4209 ($_DFF_P_) from module top (D = $flatten\game_controller_inst.\game_processor.$procmux$972.Y_B [1], Q = \game_controller_inst.game_processor.state [1], rval = 1'0).
+
+7.34.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 6 unused cells and 13 unused wires.
+<suppressed ~7 debug messages>
+
+7.34.6. Rerunning OPT passes. (Removed registers in this run.)
+
+7.34.7. Running ICE40 specific optimizations.
+
+7.34.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~1 debug messages>
+
+7.34.9. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+<suppressed ~12 debug messages>
+Removed a total of 4 cells.
+
+7.34.10. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.34.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~1 debug messages>
+
+7.34.12. Rerunning OPT passes. (Removed registers in this run.)
+
+7.34.13. Running ICE40 specific optimizations.
+
+7.34.14. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+7.34.15. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Removed a total of 0 cells.
+
+7.34.16. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.34.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+7.34.18. Finished OPT passes. (There is nothing left to do.)
+
+7.35. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+
+7.36. Executing TECHMAP pass (map to technology primitives).
+
+7.36.1. Executing Verilog-2005 frontend: C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/ff_map.v
+Parsing Verilog input from `C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/ff_map.v' to AST representation.
+Generating RTLIL representation for module `\$_DFF_N_'.
+Generating RTLIL representation for module `\$_DFF_P_'.
+Generating RTLIL representation for module `\$_DFFE_NP_'.
+Generating RTLIL representation for module `\$_DFFE_PP_'.
+Generating RTLIL representation for module `\$_DFF_NP0_'.
+Generating RTLIL representation for module `\$_DFF_NP1_'.
+Generating RTLIL representation for module `\$_DFF_PP0_'.
+Generating RTLIL representation for module `\$_DFF_PP1_'.
+Generating RTLIL representation for module `\$_DFFE_NP0P_'.
+Generating RTLIL representation for module `\$_DFFE_NP1P_'.
+Generating RTLIL representation for module `\$_DFFE_PP0P_'.
+Generating RTLIL representation for module `\$_DFFE_PP1P_'.
+Generating RTLIL representation for module `\$_SDFF_NP0_'.
+Generating RTLIL representation for module `\$_SDFF_NP1_'.
+Generating RTLIL representation for module `\$_SDFF_PP0_'.
+Generating RTLIL representation for module `\$_SDFF_PP1_'.
+Generating RTLIL representation for module `\$_SDFFCE_NP0P_'.
+Generating RTLIL representation for module `\$_SDFFCE_NP1P_'.
+Generating RTLIL representation for module `\$_SDFFCE_PP0P_'.
+Generating RTLIL representation for module `\$_SDFFCE_PP1P_'.
+Successfully finished Verilog frontend.
+
+7.36.2. Continuing TECHMAP pass.
+Using template \$_DFFE_PP_ for cells of type $_DFFE_PP_.
+Using template \$_SDFFCE_PP0P_ for cells of type $_SDFFCE_PP0P_.
+Using template \$_DFFE_NP_ for cells of type $_DFFE_NP_.
+Using template \$_DFF_P_ for cells of type $_DFF_P_.
+Using template \$_DFF_N_ for cells of type $_DFF_N_.
+Using template \$_SDFF_PP0_ for cells of type $_SDFF_PP0_.
+Using template \$_SDFF_PP1_ for cells of type $_SDFF_PP1_.
+No more expansions possible.
+<suppressed ~333 debug messages>
+
+7.37. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~7 debug messages>
+
+7.38. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+Mapping top.$auto$alumacc.cc:495:replace_alu$1325.slice[0].carry ($lut).
+Mapping top.$auto$alumacc.cc:495:replace_alu$1328.slice[0].carry ($lut).
+Mapping top.$auto$alumacc.cc:495:replace_alu$1331.slice[0].carry ($lut).
+Mapping top.$auto$alumacc.cc:495:replace_alu$1334.slice[0].carry ($lut).
+Mapping top.$auto$alumacc.cc:495:replace_alu$1337.slice[0].carry ($lut).
+Mapping top.$auto$alumacc.cc:495:replace_alu$1340.slice[0].carry ($lut).
+Mapping top.$auto$alumacc.cc:495:replace_alu$1343.slice[0].carry ($lut).
+Mapping top.$auto$alumacc.cc:495:replace_alu$1346.slice[0].carry ($lut).
+Mapping top.$auto$alumacc.cc:495:replace_alu$1349.slice[0].carry ($lut).
+Mapping top.$auto$alumacc.cc:495:replace_alu$1352.slice[0].carry ($lut).
+Mapping top.$auto$alumacc.cc:495:replace_alu$1355.slice[0].carry ($lut).
+Mapping top.$auto$alumacc.cc:495:replace_alu$1358.slice[0].carry ($lut).
+Mapping top.$auto$alumacc.cc:495:replace_alu$1361.slice[0].carry ($lut).
+Mapping top.$auto$maccmap.cc:240:synth$4299.slice[3].carry ($lut).
+Mapping top.$auto$maccmap.cc:240:synth$4299.slice[4].carry ($lut).
+
+7.39. Executing ICE40_OPT pass (performing simple optimizations).
+
+7.39.1. Running ICE40 specific optimizations.
+
+7.39.2. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~364 debug messages>
+
+7.39.3. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+<suppressed ~228 debug messages>
+Removed a total of 76 cells.
+
+7.39.4. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.39.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 1 unused cells and 1646 unused wires.
+<suppressed ~3 debug messages>
+
+7.39.6. Rerunning OPT passes. (Removed registers in this run.)
+
+7.39.7. Running ICE40 specific optimizations.
+
+7.39.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+7.39.9. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Removed a total of 0 cells.
+
+7.39.10. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.39.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+7.39.12. Finished OPT passes. (There is nothing left to do.)
+
+7.40. Executing TECHMAP pass (map to technology primitives).
+
+7.40.1. Executing Verilog-2005 frontend: C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/latches_map.v
+Parsing Verilog input from `C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/latches_map.v' to AST representation.
+Generating RTLIL representation for module `\$_DLATCH_N_'.
+Generating RTLIL representation for module `\$_DLATCH_P_'.
+Successfully finished Verilog frontend.
+
+7.40.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~4 debug messages>
+
+7.41. Executing Verilog-2005 frontend: C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/abc9_model.v
+Parsing Verilog input from `C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/abc9_model.v' to AST representation.
+Generating RTLIL representation for module `$__ICE40_CARRY_WRAPPER'.
+Successfully finished Verilog frontend.
+
+7.42. Executing ABC9 pass.
+
+7.42.1. Executing ABC9_OPS pass (helper functions for ABC9).
+
+7.42.2. Executing ABC9_OPS pass (helper functions for ABC9).
+
+7.42.3. Executing SCC pass (detecting logic loops).
+Found 0 SCCs in module top.
+Found 0 SCCs.
+
+7.42.4. Executing ABC9_OPS pass (helper functions for ABC9).
+
+7.42.5. Executing TECHMAP pass (map to technology primitives).
+
+7.42.5.1. Executing Verilog-2005 frontend: C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/techmap.v
+Parsing Verilog input from `C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+7.42.5.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~129 debug messages>
+
+7.42.6. Executing OPT pass (performing simple optimizations).
+
+7.42.6.1. Executing OPT_EXPR pass (perform const folding).
+
+7.42.6.2. Executing OPT_MERGE pass (detect identical cells).
+Removed a total of 0 cells.
+
+7.42.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Removed 0 multiplexer ports.
+
+7.42.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+Performed a total of 0 changes.
+
+7.42.6.5. Executing OPT_MERGE pass (detect identical cells).
+Removed a total of 0 cells.
+
+7.42.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.42.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+
+7.42.6.8. Executing OPT_EXPR pass (perform const folding).
+
+7.42.6.9. Finished OPT passes. (There is nothing left to do.)
+
+7.42.7. Executing TECHMAP pass (map to technology primitives).
+
+7.42.7.1. Executing Verilog-2005 frontend: C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/abc9_map.v
+Parsing Verilog input from `C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/abc9_map.v' to AST representation.
+Successfully finished Verilog frontend.
+
+7.42.7.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~2 debug messages>
+
+7.42.8. Executing Verilog-2005 frontend: C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/abc9_model.v
+Parsing Verilog input from `C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/abc9_model.v' to AST representation.
+Generating RTLIL representation for module `$__ABC9_DELAY'.
+Generating RTLIL representation for module `$__ABC9_SCC_BREAKER'.
+Generating RTLIL representation for module `$__DFF_N__$abc9_flop'.
+Generating RTLIL representation for module `$__DFF_P__$abc9_flop'.
+Successfully finished Verilog frontend.
+
+7.42.9. Executing ABC9_OPS pass (helper functions for ABC9).
+<suppressed ~423 debug messages>
+
+7.42.10. Executing ABC9_OPS pass (helper functions for ABC9).
+
+7.42.11. Executing ABC9_OPS pass (helper functions for ABC9).
+<suppressed ~2 debug messages>
+
+7.42.12. Executing TECHMAP pass (map to technology primitives).
+
+7.42.12.1. Executing Verilog-2005 frontend: C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/techmap.v
+Parsing Verilog input from `C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+7.42.12.2. Continuing TECHMAP pass.
+Using template $paramod$__ICE40_CARRY_WRAPPER\LUT=16'0110100110010110\I3_IS_CI=1'1 for cells of type $paramod$__ICE40_CARRY_WRAPPER\LUT=16'0110100110010110\I3_IS_CI=1'1.
+Using template SB_CARRY for cells of type SB_CARRY.
+Using template $paramod\SB_LUT4\LUT_INIT=16'0110100110010110 for cells of type SB_LUT4.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $logic_or.
+Using extmapper simplemap for cells of type $mux.
+No more expansions possible.
+<suppressed ~156 debug messages>
+
+7.42.13. Executing OPT pass (performing simple optimizations).
+
+7.42.13.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~4 debug messages>
+
+7.42.13.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+<suppressed ~29 debug messages>
+Removed a total of 12 cells.
+
+7.42.13.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+7.42.13.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+7.42.13.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Removed a total of 0 cells.
+
+7.42.13.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.42.13.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 24 unused wires.
+<suppressed ~1 debug messages>
+
+7.42.13.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+7.42.13.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+7.42.13.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+7.42.13.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+7.42.13.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Removed a total of 0 cells.
+
+7.42.13.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.42.13.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+7.42.13.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+7.42.13.16. Finished OPT passes. (There is nothing left to do.)
+
+7.42.14. Executing AIGMAP pass (map logic to AIG).
+Module top: replaced 7 cells with 43 new cells, skipped 11 cells.
+  replaced 2 cell types:
+       2 $_OR_
+       5 $_MUX_
+  not replaced 3 cell types:
+       8 $specify2
+       1 $_NOT_
+       2 $_AND_
+
+7.42.15. Executing AIGMAP pass (map logic to AIG).
+Module top: replaced 808 cells with 4981 new cells, skipped 1204 cells.
+  replaced 3 cell types:
+     225 $_OR_
+      13 $_XOR_
+     570 $_MUX_
+  not replaced 20 cell types:
+       5 $scopeinfo
+     112 $_NOT_
+     283 $_AND_
+       7 SB_DFF
+     231 SB_DFFE
+      37 SB_DFFSR
+       1 SB_DFFSS
+      14 SB_DFFESR
+      10 SB_DFFN
+      11 SB_DFFNE
+       1 $paramod$e9736612facc31173368dd0d3a3924ea287e5927\SB_RAM40_4KNRNW
+      71 $paramod$__ICE40_CARRY_WRAPPER\LUT=16'0110100110010110\I3_IS_CI=1'1
+       1 $paramod$__ABC9_DELAY\DELAY=32'00000000000000000000000010000101
+     311 $paramod$__ABC9_DELAY\DELAY=32'00000000000000000000000000010101
+      63 $paramod$__ABC9_DELAY\DELAY=32'00000000000000000000000011001011
+      16 $paramod$__ABC9_DELAY\DELAY=32'00000000000000000000000100010010
+       2 $paramod$__ABC9_DELAY\DELAY=32'00000000000000000000000100001011
+      11 $paramod$__ABC9_DELAY\DELAY=32'00000000000000000000000011100000
+       1 $paramod$__ABC9_DELAY\DELAY=32'00000000000000000000000001100010
+      16 $paramod$__ABC9_DELAY\DELAY=32'00000000000000000000000010100001
+
+7.42.15.1. Executing ABC9_OPS pass (helper functions for ABC9).
+
+7.42.15.2. Executing ABC9_OPS pass (helper functions for ABC9).
+
+7.42.15.3. Executing XAIGER backend.
+<suppressed ~338 debug messages>
+Extracted 2257 AND gates and 6442 wires from module `top' to a netlist network with 320 inputs and 569 outputs.
+
+7.42.15.4. Executing ABC9_EXE pass (technology mapping using ABC9).
+
+7.42.15.5. Executing ABC9.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_lut <abc-temp-dir>/input.lut 
+ABC: + read_box <abc-temp-dir>/input.box 
+ABC: + &read <abc-temp-dir>/input.xaig 
+ABC: + &ps 
+ABC: <abc-temp-dir>/input : i/o =    320/    569  and =    2010  lev =   24 (   3.13)  mem = 0.06 MB  box = 492  bb = 421
+ABC: + &scorr 
+ABC: Warning: The network is combinational.
+ABC: + &sweep 
+ABC: + &dc2 
+ABC: + &dch -f 
+ABC: + &ps 
+ABC: <abc-temp-dir>/input : i/o =    320/    569  and =    2663  lev =   24 (   2.27)  mem = 0.07 MB  ch =  322  box = 492  bb = 421
+ABC: cst =       0  cls =    290  lit =     322  unused =    2934  proof =     0
+ABC: + &if -W 250 -v 
+ABC: K = 4. Memory (bytes): Truth =    0. Cut =   52. Obj =  136. Set =  564. CutMin = no
+ABC: Node =    2663.  Ch =   290.  Total mem =    0.71 MB. Peak cut mem =    0.07 MB.
+ABC: P:  Del = 5686.00.  Ar =     937.0.  Edge =     3362.  Cut =    16149.  T =     0.00 sec
+ABC: P:  Del = 5686.00.  Ar =     913.0.  Edge =     3461.  Cut =    15586.  T =     0.00 sec
+ABC: P:  Del = 5686.00.  Ar =     852.0.  Edge =     3154.  Cut =    16477.  T =     0.00 sec
+ABC: F:  Del = 5686.00.  Ar =     821.0.  Edge =     3023.  Cut =    13660.  T =     0.00 sec
+ABC: A:  Del = 5686.00.  Ar =     788.0.  Edge =     2514.  Cut =    13512.  T =     0.00 sec
+ABC: A:  Del = 5686.00.  Ar =     787.0.  Edge =     2512.  Cut =    13664.  T =     0.00 sec
+ABC: Total time =     0.01 sec
+ABC: + &write -n <abc-temp-dir>/output.aig 
+ABC: + &mfs 
+ABC: + &ps -l 
+ABC: <abc-temp-dir>/input : i/o =    320/    569  and =    1922  lev =   20 (   2.24)  mem = 0.06 MB  box = 492  bb = 421
+ABC: Mapping (K=4)  :  lut =    775  edge =    2461  lev =    8 (1.40)  Boxes are not in a topological order. Switching to level computation without boxes.
+ABC: levB =   20  mem = 0.03 MB
+ABC: LUT = 775 : 2=202 26.1 %  3=235 30.3 %  4=338 43.6 %  Ave = 3.18
+ABC: + &write -n <abc-temp-dir>/output.aig 
+ABC: + time 
+ABC: elapse: 0.31 seconds, total: 0.31 seconds
+
+7.42.15.6. Executing AIGER frontend.
+<suppressed ~1790 debug messages>
+Removed 2375 unused cells and 4619 unused wires.
+
+7.42.15.7. Executing ABC9_OPS pass (helper functions for ABC9).
+ABC RESULTS:              $lut cells:      788
+ABC RESULTS:   $paramod$__ICE40_CARRY_WRAPPER\LUT=16'0110100110010110\I3_IS_CI=1'1 cells:       71
+ABC RESULTS:           input signals:       55
+ABC RESULTS:          output signals:      569
+Removing temp directory.
+
+7.42.16. Executing TECHMAP pass (map to technology primitives).
+
+7.42.16.1. Executing Verilog-2005 frontend: C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/abc9_unmap.v
+Parsing Verilog input from `C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/abc9_unmap.v' to AST representation.
+Generating RTLIL representation for module `\$__DFF_x__$abc9_flop'.
+Generating RTLIL representation for module `\$__ABC9_SCC_BREAKER'.
+Successfully finished Verilog frontend.
+
+7.42.16.2. Continuing TECHMAP pass.
+Using template $paramod$__ICE40_CARRY_WRAPPER\LUT=16'0110100110010110\I3_IS_CI=1'1 for cells of type $paramod$__ICE40_CARRY_WRAPPER\LUT=16'0110100110010110\I3_IS_CI=1'1.
+Using template $paramod$e9736612facc31173368dd0d3a3924ea287e5927\SB_RAM40_4KNRNW for cells of type $paramod$e9736612facc31173368dd0d3a3924ea287e5927\SB_RAM40_4KNRNW.
+No more expansions possible.
+<suppressed ~79 debug messages>
+
+7.43. Executing ICE40_WRAPCARRY pass (wrap carries).
+
+7.44. Executing TECHMAP pass (map to technology primitives).
+
+7.44.1. Executing Verilog-2005 frontend: C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/ff_map.v
+Parsing Verilog input from `C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/ff_map.v' to AST representation.
+Generating RTLIL representation for module `\$_DFF_N_'.
+Generating RTLIL representation for module `\$_DFF_P_'.
+Generating RTLIL representation for module `\$_DFFE_NP_'.
+Generating RTLIL representation for module `\$_DFFE_PP_'.
+Generating RTLIL representation for module `\$_DFF_NP0_'.
+Generating RTLIL representation for module `\$_DFF_NP1_'.
+Generating RTLIL representation for module `\$_DFF_PP0_'.
+Generating RTLIL representation for module `\$_DFF_PP1_'.
+Generating RTLIL representation for module `\$_DFFE_NP0P_'.
+Generating RTLIL representation for module `\$_DFFE_NP1P_'.
+Generating RTLIL representation for module `\$_DFFE_PP0P_'.
+Generating RTLIL representation for module `\$_DFFE_PP1P_'.
+Generating RTLIL representation for module `\$_SDFF_NP0_'.
+Generating RTLIL representation for module `\$_SDFF_NP1_'.
+Generating RTLIL representation for module `\$_SDFF_PP0_'.
+Generating RTLIL representation for module `\$_SDFF_PP1_'.
+Generating RTLIL representation for module `\$_SDFFCE_NP0P_'.
+Generating RTLIL representation for module `\$_SDFFCE_NP1P_'.
+Generating RTLIL representation for module `\$_SDFFCE_PP0P_'.
+Generating RTLIL representation for module `\$_SDFFCE_PP1P_'.
+Successfully finished Verilog frontend.
+
+7.44.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~22 debug messages>
+Removed 194 unused cells and 7583 unused wires.
+
+7.45. Executing OPT_LUT pass (optimize LUTs).
+Discovering LUTs.
+Number of LUTs:      851
+  1-LUT               13
+  2-LUT              215
+  3-LUT              285
+  4-LUT              338
+  with \SB_CARRY    (#0)   49
+  with \SB_CARRY    (#1)   50
+
+Eliminating LUTs.
+Number of LUTs:      851
+  1-LUT               13
+  2-LUT              215
+  3-LUT              285
+  4-LUT              338
+  with \SB_CARRY    (#0)   49
+  with \SB_CARRY    (#1)   50
+
+Combining LUTs.
+Number of LUTs:      851
+  1-LUT               13
+  2-LUT              215
+  3-LUT              285
+  4-LUT              338
+  with \SB_CARRY    (#0)   49
+  with \SB_CARRY    (#1)   50
+
+Eliminated 0 LUTs.
+Combined 0 LUTs.
+<suppressed ~3743 debug messages>
+
+7.46. Executing TECHMAP pass (map to technology primitives).
+
+7.46.1. Executing Verilog-2005 frontend: C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/cells_map.v
+Parsing Verilog input from `C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/cells_map.v' to AST representation.
+Generating RTLIL representation for module `\$lut'.
+Successfully finished Verilog frontend.
+
+7.46.2. Continuing TECHMAP pass.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'1000 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00100000 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00010000 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00000100 for cells of type $lut.
+Using template $paramod$873c285bdccf0ac2b60d2304ea5cd14bf211d2a6\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00000010 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00000001 for cells of type $lut.
+Using template $paramod$f8f63b209b7230e81958663ff24fef1613156af7\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00001000 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10000000 for cells of type $lut.
+Using template $paramod$658b9ed803f0d3d335616d3858b53e0a2522f1e8\$lut for cells of type $lut.
+Using template $paramod$3f8de76d5901ddf9563eb3c7b60ca602ef842817\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01000000 for cells of type $lut.
+Using template $paramod$6e238df02989b317f10820a22773676e71120644\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11011100 for cells of type $lut.
+Using template $paramod$6d6beead1425af15cf78b27fd9b11b41b5d4bce8\$lut for cells of type $lut.
+Using template $paramod$027b71830bd0fbfb04ad11206c5a0de76ed9d3f5\$lut for cells of type $lut.
+Using template $paramod$766f851776a2d25e13728c9147ddfe7ff70917a3\$lut for cells of type $lut.
+Using template $paramod$f85f1073c412d406200a6a72283f918c8b751314\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0100 for cells of type $lut.
+Using template $paramod$571404c0889eaf57f492cb5e37f8acb5df5852f9\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0001 for cells of type $lut.
+Using template $paramod$364c9ffbffac467d60dfec81bba4e18476c15602\$lut for cells of type $lut.
+Using template $paramod$e51a8a571bee774247b38f52d6e85fd62ae52cea\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10110001 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0111 for cells of type $lut.
+Using template $paramod$29fb0dcbea7e19908c494ce4a8a756b15e2a78b6\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11110010 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0010 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11010001 for cells of type $lut.
+Using template $paramod$fd904e9e35cfd343a9df248824bd3f1408724879\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10100010 for cells of type $lut.
+Using template $paramod$179512a187da069f3b79ef6612a41e494e7d54b6\$lut for cells of type $lut.
+Using template $paramod$66caeb00a39d236782a97659e3bd99621b74681b\$lut for cells of type $lut.
+Using template $paramod$953604ae176f43041732f47843dcd3bd5f6a3420\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'1110 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'1101 for cells of type $lut.
+Using template $paramod$272652f6c6fbe9a75eff76e45cc7e2788835518b\$lut for cells of type $lut.
+Using template $paramod$df52426f17762463b0f4c570355d1f823f6f99e8\$lut for cells of type $lut.
+Using template $paramod$d2025fade8bb4adae7258de6a89d72ad633b2a17\$lut for cells of type $lut.
+Using template $paramod$15efa44280f2a77bf023b68f95d9df5681d9dd99\$lut for cells of type $lut.
+Using template $paramod$81d8a60fd95b1a9f9ef71c12a774ae6988cb9fd5\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10011110 for cells of type $lut.
+Using template $paramod$d6ca727e39f31d51d29072e0f33aa09c65e37336\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11011111 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10101100 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11001010 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11011000 for cells of type $lut.
+Using template $paramod$a1d323730045824cfc84bb9f4ee8031f1c4dcc9e\$lut for cells of type $lut.
+Using template $paramod$be48d952fcad8a16b8d84daa4c48a3065f343e5e\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00010101 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01110000 for cells of type $lut.
+Using template $paramod$baa9d2fb2d21010939721b85aa9f11effe0b53c4\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00100011 for cells of type $lut.
+Using template $paramod$7c085cdbf0919cd3ad402d9495d97f0d71e4db93\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00010011 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00000111 for cells of type $lut.
+Using template $paramod$018d71a0fe325d6362687fe53ac13dd6340e400d\$lut for cells of type $lut.
+Using template $paramod$db08fd84fb3c4d6a41eaec6adfffe445fb7eb17f\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11100100 for cells of type $lut.
+Using template $paramod$9e394303e290a474880b56f98766417009256d93\$lut for cells of type $lut.
+Using template $paramod$712505941a295086314c22735153725461a87f4a\$lut for cells of type $lut.
+Using template $paramod$2ec6422db00d358fc7469efce6208bffbc8521cd\$lut for cells of type $lut.
+Using template $paramod$068092ddede495d8462ffe530e6d91711913edbc\$lut for cells of type $lut.
+Using template $paramod$6e46ec5a196ba1a24b8e69ab094cadc07c13ac1f\$lut for cells of type $lut.
+Using template $paramod$c8f16510db975553c8b0be1064e8f5234175f8a8\$lut for cells of type $lut.
+Using template $paramod$9dfe2a25d99d8640a9f67a2438aaca85b684d257\$lut for cells of type $lut.
+Using template $paramod$a7c07944e10969b2e1fd563a5b72f89493cb3705\$lut for cells of type $lut.
+Using template $paramod$101238f3d8d49ab12a9b49a2f01cd503b26e9c61\$lut for cells of type $lut.
+Using template $paramod$f9813472aa48e533b3838c6f2316dc2e78c66111\$lut for cells of type $lut.
+Using template $paramod$c1a19a87ccbbb03d43a72335db63f692ddf82cc1\$lut for cells of type $lut.
+Using template $paramod$5e9374f44a27c3f8a1c38af244ec43ceb4fb8d4f\$lut for cells of type $lut.
+Using template $paramod$8e44661def013b6bf9fe6f8b049ef2c838d749f9\$lut for cells of type $lut.
+Using template $paramod$c6a0421f5b5114b68e9782f0585d571421cf8f01\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10101000 for cells of type $lut.
+Using template $paramod$e49f6e3576ef1a6d2f58c54414dbb786af8cc869\$lut for cells of type $lut.
+Using template $paramod$4bb876346cbc5d13aef9f873277f12d388c5d51a\$lut for cells of type $lut.
+Using template $paramod$30305e55a780880b9c824fe3509a4d981acb0f2b\$lut for cells of type $lut.
+Using template $paramod$47a8214374025465e226fa66bee690ff33268a25\$lut for cells of type $lut.
+Using template $paramod$a5516fc31d1e552de2435200bb732b4d4ad63a9c\$lut for cells of type $lut.
+Using template $paramod$20235ca863361fbc253329cfc7eeea38c77404dc\$lut for cells of type $lut.
+Using template $paramod$1ec3fb8fd1fa98216cb96b4422de32c4ba5f6c9c\$lut for cells of type $lut.
+Using template $paramod$728e616c918eb05878d70b2bb240e381ea2847b9\$lut for cells of type $lut.
+Using template $paramod$992bdc10cff2c6edd722994f0e1044bc863f79f7\$lut for cells of type $lut.
+Using template $paramod$d1dc785fc5b97e7bec2be30ee7302c8cf250ad22\$lut for cells of type $lut.
+Using template $paramod$b287726797d0722f64e731f1134f7c05af8f1578\$lut for cells of type $lut.
+Using template $paramod$df23d368a6ae8908771963811f5ab56f622887ca\$lut for cells of type $lut.
+Using template $paramod$a50be0e6fa3a01511bb234559cb74fb8bd3e2061\$lut for cells of type $lut.
+Using template $paramod$16894c241be5ea1f024e9339dea788b4dbe184ae\$lut for cells of type $lut.
+Using template $paramod$18455d4fd1270af2266bf4bb1c44971b2eb6b37a\$lut for cells of type $lut.
+Using template $paramod$65d5d5c1e01bf41ee659754efba932f3d99198e5\$lut for cells of type $lut.
+Using template $paramod$4282def8dbd6df3d1248ad282c629bee684502c2\$lut for cells of type $lut.
+Using template $paramod$5502a85110dbca29ac631107f0b0635e7fade476\$lut for cells of type $lut.
+Using template $paramod$32abbd1d449a67fb913b4733374e345d4c17175b\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00011011 for cells of type $lut.
+Using template $paramod$7ffc04c088a4897014506d1e561a14b627924059\$lut for cells of type $lut.
+Using template $paramod$e6a488add0b5a2d742e2ae29f62ce7616e04271d\$lut for cells of type $lut.
+Using template $paramod$dbdbcb07b9994e498bb1324e5c006c6aa08a7a37\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01100010 for cells of type $lut.
+Using template $paramod$e01a027fedb28671a20c130493a89c7afd4e87d3\$lut for cells of type $lut.
+Using template $paramod$24b67fade1852074c0ac6a4c585dd4228e286f08\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01101001 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11101000 for cells of type $lut.
+Using template $paramod$a20d493743c6e762e93052351143ea302aa9a813\$lut for cells of type $lut.
+Using template $paramod$1e9d31fd9d29ec2b288c09d6ff4a2646e026682e\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11111110 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11001110 for cells of type $lut.
+Using template $paramod$c3005774ab606870d3f77578e9bdbfebdca5560c\$lut for cells of type $lut.
+Using template $paramod$cad45b6c9da81941161a13849773fe2ed4bc1c6f\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01010001 for cells of type $lut.
+Using template $paramod$fcff9a7b1687e357a40264efcefe8443c8b2971a\$lut for cells of type $lut.
+Using template $paramod$7d35f3eb4056e6484203c99fe42cfcf1dfaba704\$lut for cells of type $lut.
+Using template $paramod$bba54c1ef87367812b4c15f4aed5ac70773df775\$lut for cells of type $lut.
+Using template $paramod$19451f719aa4a75f15cb977ed4212a1c1a1550e9\$lut for cells of type $lut.
+Using template $paramod$32ccf65669c41e1e3bce1f16051f6d60ad96a2a0\$lut for cells of type $lut.
+Using template $paramod$5183b4454493323aca6310872659274580528fcf\$lut for cells of type $lut.
+Using template $paramod$df196ed0a1da5c4a58c5e08a1dac304fd3fccaab\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00001101 for cells of type $lut.
+Using template $paramod$37203517188e0e81c6d1574dd1c274ed56646adf\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00101010 for cells of type $lut.
+Using template $paramod$11ec7271d8e6e5aeaace08c13e4c601f10e31038\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000001\LUT=2'01 for cells of type $lut.
+Using template $paramod$fb5ee0bdef1c4e74aaf1fd8efae98b46a2f5e564\$lut for cells of type $lut.
+Using template $paramod$a15fd389a2f54cb7b94707b25934d226e68d9e2e\$lut for cells of type $lut.
+No more expansions possible.
+<suppressed ~2466 debug messages>
+Removed 0 unused cells and 1950 unused wires.
+
+7.47. Executing AUTONAME pass.
+Renamed 18983 objects in module top (66 iterations).
+<suppressed ~1897 debug messages>
+
+7.48. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `top'. Setting top module to top.
+
+7.48.1. Analyzing design hierarchy..
+Top module:  \top
+
+7.48.2. Analyzing design hierarchy..
+Top module:  \top
+Removed 0 unused modules.
+
+7.49. Printing statistics.
+
+=== top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      746 wires
+     1752 wire bits
+      746 public wires
+     1752 public wire bits
+        3 ports
+        3 port bits
+        6 cells
+        5   $scopeinfo
+        1   SB_RAM40_4KNRNW
+     1220 submodules
+       58   SB_CARRY
+        7   SB_DFF
+      231   SB_DFFE
+       14   SB_DFFESR
+       10   SB_DFFN
+       11   SB_DFFNE
+       37   SB_DFFSR
+        1   SB_DFFSS
+      851   SB_LUT4
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+        6 top
+
+        +----------Count including submodules.
+        | 
+      746 wires
+     1752 wire bits
+      746 public wires
+     1752 public wire bits
+        3 ports
+        3 port bits
+        - memories
+        - memory bits
+        - processes
+        6 cells
+        5   $scopeinfo
+        1   SB_RAM40_4KNRNW
+     1220 submodules
+       58   SB_CARRY
+        7   SB_DFF
+      231   SB_DFFE
+       14   SB_DFFESR
+       10   SB_DFFN
+       11   SB_DFFNE
+       37   SB_DFFSR
+        1   SB_DFFSS
+      851   SB_LUT4
+
+7.50. Executing CHECK pass (checking for obvious problems).
+Checking module top...
+Found and reported 0 problems.
+
+7.51. Executing JSON backend.
+
+End of script. Logfile hash: cbe9e88cb3
+Yosys 0.57+7 (git sha1 012ddc2f1, x86_64-w64-mingw32-g++ 13.2.1 -O3)
+Time spent: 1% 44x opt_expr (0 sec), 1% 32x opt_clean (0 sec), ...

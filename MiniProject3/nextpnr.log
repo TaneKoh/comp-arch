@@ -1,0 +1,238 @@
+Info: constrained 'LED' to bel 'X8/Y31/io0'
+Info: constrained 'clk' to bel 'X19/Y0/io1'
+Info: constrained '_48b' to bel 'X9/Y31/io1'
+
+Info: Packing constants..
+Info: Packing IOs..
+Info: Packing LUT-FFs..
+Info:      686 LCs used as LUT4 only
+Info:      165 LCs used as LUT4 and DFF
+Info: Packing non-LUT FFs..
+Info:      146 LCs used as DFF only
+Info: Packing carries..
+Info:       13 LCs used as CARRY only
+Info: Packing indirect carry+LUT pairs...
+Info:        1 LUTs merged into carry LCs
+Info: Packing RAMs..
+Info: Placing PLLs..
+Info: Packing special functions..
+Info: Packing PLLs..
+Info: Promoting globals..
+Info: promoting clk$SB_IO_IN (fanout 313)
+Info: promoting display_controller_inst.state_SB_LUT4_I3_O[2] [reset] (fanout 25)
+Info: promoting shift_reg_SB_DFFE_Q_E [cen] (fanout 24)
+Info: Constraining chains...
+Info:       18 LCs used to legalise carry chains.
+Info: Checksum: 0x4458b0c6
+
+Info: Device utilisation:
+Info: 	         ICESTORM_LC:    1029/   5280    19%
+Info: 	        ICESTORM_RAM:       1/     30     3%
+Info: 	               SB_IO:       3/     96     3%
+Info: 	               SB_GB:       3/      8    37%
+Info: 	        ICESTORM_PLL:       0/      1     0%
+Info: 	         SB_WARMBOOT:       0/      1     0%
+Info: 	        ICESTORM_DSP:       0/      8     0%
+Info: 	      ICESTORM_HFOSC:       0/      1     0%
+Info: 	      ICESTORM_LFOSC:       0/      1     0%
+Info: 	              SB_I2C:       0/      2     0%
+Info: 	              SB_SPI:       0/      2     0%
+Info: 	              IO_I3C:       0/      2     0%
+Info: 	         SB_LEDDA_IP:       0/      1     0%
+Info: 	         SB_RGBA_DRV:       0/      1     0%
+Info: 	      ICESTORM_SPRAM:       0/      4     0%
+
+Info: Placed 3 cells based on constraints.
+Info: Creating initial analytic placement for 960 cells, random placement wirelen = 25136.
+Info:     at initial placer iter 0, wirelen = 19
+Info:     at initial placer iter 1, wirelen = 27
+Info:     at initial placer iter 2, wirelen = 23
+Info:     at initial placer iter 3, wirelen = 22
+Info: Running main analytical placer, max placement attempts per cell = 134162.
+Info:     at iteration #1, type ALL: wirelen solved = 19, spread = 3929, legal = 5016; time = 0.04s
+Info:     at iteration #2, type ALL: wirelen solved = 132, spread = 3252, legal = 4357; time = 0.03s
+Info:     at iteration #3, type ALL: wirelen solved = 206, spread = 3312, legal = 4432; time = 0.03s
+Info:     at iteration #4, type ALL: wirelen solved = 370, spread = 3094, legal = 4437; time = 0.03s
+Info:     at iteration #5, type ALL: wirelen solved = 549, spread = 2953, legal = 4246; time = 0.03s
+Info:     at iteration #6, type ALL: wirelen solved = 590, spread = 2900, legal = 4047; time = 0.02s
+Info:     at iteration #7, type ALL: wirelen solved = 778, spread = 2933, legal = 4136; time = 0.02s
+Info:     at iteration #8, type ALL: wirelen solved = 813, spread = 3047, legal = 4249; time = 0.02s
+Info:     at iteration #9, type ALL: wirelen solved = 938, spread = 3036, legal = 4314; time = 0.03s
+Info:     at iteration #10, type ALL: wirelen solved = 906, spread = 3240, legal = 3887; time = 0.02s
+Info:     at iteration #11, type ALL: wirelen solved = 1169, spread = 2966, legal = 4014; time = 0.02s
+Info:     at iteration #12, type ALL: wirelen solved = 1144, spread = 2877, legal = 4283; time = 0.03s
+Info:     at iteration #13, type ALL: wirelen solved = 1123, spread = 2953, legal = 4114; time = 0.03s
+Info:     at iteration #14, type ALL: wirelen solved = 1181, spread = 2868, legal = 4302; time = 0.03s
+Info:     at iteration #15, type ALL: wirelen solved = 1209, spread = 2844, legal = 4179; time = 0.02s
+Info: HeAP Placer Time: 0.56s
+Info:   of which solving equations: 0.25s
+Info:   of which spreading cells: 0.03s
+Info:   of which strict legalisation: 0.17s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 977, wirelen = 3887
+Info:   at iteration #5: temp = 0.000000, timing cost = 1101, wirelen = 2994
+Info:   at iteration #10: temp = 0.000000, timing cost = 1074, wirelen = 2779
+Info:   at iteration #15: temp = 0.000000, timing cost = 1091, wirelen = 2685
+Info:   at iteration #20: temp = 0.000000, timing cost = 1106, wirelen = 2603
+Info:   at iteration #25: temp = 0.000000, timing cost = 1050, wirelen = 2564
+Info:   at iteration #27: temp = 0.000000, timing cost = 1068, wirelen = 2551 
+Info: SA placement time 0.69s
+
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 14.83 MHz (PASS at 12.00 MHz)
+
+Info: Max delay posedge clk$SB_IO_IN_$glb_clk -> <async>: 11.93 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 4 endpoint(s)
+Info:          + represents [1,4) endpoint(s)
+Info: [  7944,  11522) |*+
+Info: [ 11522,  15100) | 
+Info: [ 15100,  18678) |+
+Info: [ 18678,  22256) |*******+
+Info: [ 22256,  25834) |***************+
+Info: [ 25834,  29412) |**********+
+Info: [ 29412,  32990) |************+
+Info: [ 32990,  36568) |+
+Info: [ 36568,  40146) | 
+Info: [ 40146,  43724) | 
+Info: [ 43724,  47302) | 
+Info: [ 47302,  50880) |*****+
+Info: [ 50880,  54458) |**********+
+Info: [ 54458,  58036) | 
+Info: [ 58036,  61614) |+
+Info: [ 61614,  65192) |*************+
+Info: [ 65192,  68770) |************************************************************ 
+Info: [ 68770,  72348) |**********************************************+
+Info: [ 72348,  75926) |********************+
+Info: [ 75926,  79504) |****************************************+
+Info: Checksum: 0x94ca4a2b
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 3280 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |       98        893 |   98   893 |      2470|       0.16       0.16|
+Info:       2000 |      482       1506 |  384   613 |      1932|       0.11       0.27|
+Info:       3000 |      714       2272 |  232   766 |      1248|       0.14       0.41|
+Info:       4000 |     1002       2980 |  288   708 |       697|       0.15       0.56|
+Info:       4867 |     1140       3672 |  138   692 |         0|       0.18       0.74|
+Info: Routing complete.
+Info: Router1 time 0.74s
+Info: Checksum: 0xdd3a6f88
+
+Info: Critical path report for clock 'clk$SB_IO_IN_$glb_clk' (posedge -> negedge):
+Info:       type curr  total name
+Info:   clk-to-q  1.39  1.39 Source game_controller_inst.game_processor.j_SB_DFFE_Q_DFFLC.O
+Info:    routing  1.76  3.15 Net game_controller_inst.game_processor.j[2] (3,20) -> (2,19)
+Info:                          Sink game_controller_inst.game_processor.i_SB_DFFESR_Q_D_SB_LUT4_I1_3_O_SB_LUT4_O_I2_SB_LUT4_O_I0_SB_LUT4_O_I3_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               src/game_processor.sv:32.11-32.12
+Info:      logic  1.21  4.36 Source game_controller_inst.game_processor.i_SB_DFFESR_Q_D_SB_LUT4_I1_3_O_SB_LUT4_O_I2_SB_LUT4_O_I0_SB_LUT4_O_I3_SB_LUT4_O_LC.O
+Info:    routing  3.06  7.41 Net game_controller_inst.game_processor.i_SB_DFFESR_Q_D_SB_LUT4_I1_3_O_SB_LUT4_O_I2_SB_LUT4_O_I0_SB_LUT4_O_I3[3] (2,19) -> (2,24)
+Info:                          Sink game_controller_inst.game_processor.i_SB_DFFESR_Q_D_SB_LUT4_I1_3_O_SB_LUT4_O_I2_SB_LUT4_O_I0_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  8.29 Source game_controller_inst.game_processor.i_SB_DFFESR_Q_D_SB_LUT4_I1_3_O_SB_LUT4_O_I2_SB_LUT4_O_I0_SB_LUT4_O_LC.O
+Info:    routing  1.76  10.05 Net game_controller_inst.game_processor.i_SB_DFFESR_Q_D_SB_LUT4_I1_3_O_SB_LUT4_O_I2_SB_LUT4_O_I0[0] (2,24) -> (3,24)
+Info:                          Sink game_controller_inst.game_processor.i_SB_DFFESR_Q_D_SB_LUT4_I1_3_O_SB_LUT4_O_I2_SB_LUT4_O_LC.I0
+Info:                          Defined in:
+Info:                               C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.28  11.33 Source game_controller_inst.game_processor.i_SB_DFFESR_Q_D_SB_LUT4_I1_3_O_SB_LUT4_O_I2_SB_LUT4_O_LC.O
+Info:    routing  1.76  13.09 Net game_controller_inst.game_processor.i_SB_DFFESR_Q_D_SB_LUT4_I1_3_O_SB_LUT4_O_I2[0] (3,24) -> (2,24)
+Info:                          Sink game_controller_inst.game_processor.i_SB_DFFESR_Q_D_SB_LUT4_I1_3_O_SB_LUT4_O_I2_SB_LUT4_I2_LC.I2
+Info:                          Defined in:
+Info:                               C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  14.30 Source game_controller_inst.game_processor.i_SB_DFFESR_Q_D_SB_LUT4_I1_3_O_SB_LUT4_O_I2_SB_LUT4_I2_LC.O
+Info:    routing  1.76  16.06 Net game_controller_inst.game_processor.i_SB_DFFESR_Q_D_SB_LUT4_I1_3_O_SB_LUT4_O_I2_SB_LUT4_I2_O[2] (2,24) -> (2,24)
+Info:                          Sink game_controller_inst.game_processor.i_SB_DFFESR_Q_D_SB_LUT4_I1_3_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_I2_LC.I2
+Info:                          Defined in:
+Info:                               C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  17.26 Source game_controller_inst.game_processor.i_SB_DFFESR_Q_D_SB_LUT4_I1_3_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_I2_LC.O
+Info:    routing  2.95  20.22 Net game_controller_inst.game_processor.i_SB_DFFESR_Q_D_SB_LUT4_I1_3_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_I2_O[2] (2,24) -> (2,20)
+Info:                          Sink game_controller_inst.game_processor.i_SB_DFFESR_Q_D_SB_LUT4_I1_3_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_I2_O_SB_LUT4_I0_LC.I2
+Info:                          Defined in:
+Info:                               C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  21.42 Source game_controller_inst.game_processor.i_SB_DFFESR_Q_D_SB_LUT4_I1_3_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_I2_O_SB_LUT4_I0_LC.O
+Info:    routing  1.76  23.18 Net game_controller_inst.game_processor.i_SB_DFFESR_Q_D_SB_LUT4_I1_O_SB_LUT4_I0_O[3] (2,20) -> (2,19)
+Info:                          Sink game_controller_inst.game_processor.total_SB_DFFNE_Q_2_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  24.06 Source game_controller_inst.game_processor.total_SB_DFFNE_Q_2_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_LC.O
+Info:    routing  1.76  25.82 Net game_controller_inst.game_processor.total_SB_DFFNE_Q_2_D_SB_LUT4_O_I2_SB_LUT4_O_I2[2] (2,19) -> (2,19)
+Info:                          Sink game_controller_inst.game_processor.total_SB_DFFNE_Q_3_D_SB_LUT4_O_I1_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  27.02 Source game_controller_inst.game_processor.total_SB_DFFNE_Q_3_D_SB_LUT4_O_I1_SB_LUT4_O_LC.O
+Info:    routing  1.76  28.78 Net game_controller_inst.game_processor.total_SB_DFFNE_Q_3_D_SB_LUT4_O_I1[1] (2,19) -> (2,18)
+Info:                          Sink game_controller_inst.game_processor.total_SB_DFFNE_Q_3_D_SB_LUT4_O_LC.I1
+Info:                          Defined in:
+Info:                               C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.68  29.46 Source game_controller_inst.game_processor.total_SB_DFFNE_Q_3_D_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  29.46 Net game_controller_inst.game_processor.total_SB_DFFNE_Q_2_D_SB_LUT4_O_I2[3] (2,18) -> (2,18)
+Info:                          Sink game_controller_inst.game_processor.total_SB_DFFNE_Q_2_D_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  29.74 Source game_controller_inst.game_processor.total_SB_DFFNE_Q_2_D_SB_LUT4_O_LC.COUT
+Info:    routing  0.66  30.40 Net $nextpnr_ICESTORM_LC_15$I3 (2,18) -> (2,18)
+Info:                          Sink $nextpnr_ICESTORM_LC_15.I3
+Info:      logic  0.87  31.27 Source $nextpnr_ICESTORM_LC_15.O
+Info:    routing  1.76  33.03 Net game_controller_inst.game_processor.total_SB_DFFNE_Q_1_D (2,18) -> (2,19)
+Info:                          Sink game_controller_inst.game_processor.total_SB_DFFNE_Q_1_DFFLC.I0
+Info:                          Defined in:
+Info:                               C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      setup  1.23  34.27 Source game_controller_inst.game_processor.total_SB_DFFNE_Q_1_DFFLC.I0
+Info: 13.51 ns logic, 20.76 ns routing
+
+Info: Critical path report for cross-domain path 'posedge clk$SB_IO_IN_$glb_clk' -> '<async>':
+Info:       type curr  total name
+Info:   clk-to-q  1.39  1.39 Source LED_matrix.cycle_count_SB_DFFESR_Q_1_D_SB_LUT4_O_LC.O
+Info:    routing  1.76  3.15 Net LED_matrix.cycle_count[2] (10,14) -> (10,15)
+Info:                          Sink LED_matrix.bit_being_sent_SB_LUT4_I3_LC.I0
+Info:                          Defined in:
+Info:                               C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.28  4.43 Source LED_matrix.bit_being_sent_SB_LUT4_I3_LC.O
+Info:    routing  1.76  6.20 Net _48b_SB_LUT4_O_I2[1] (10,15) -> (10,15)
+Info:                          Sink _48b_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               C:\Users\mkoh\DOWNLO~1\OSS-CA~1\bin\../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  7.40 Source _48b_SB_LUT4_O_LC.O
+Info:    routing  4.90  12.30 Net _48b$SB_IO_OUT (10,15) -> (9,31)
+Info:                          Sink _48b$sb_io.D_OUT_0
+Info:                          Defined in:
+Info:                               src/top.sv:181.6-181.17
+Info: 3.88 ns logic, 8.42 ns routing
+
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 14.59 MHz (PASS at 12.00 MHz)
+
+Info: Max delay posedge clk$SB_IO_IN_$glb_clk -> <async>: 12.30 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 3 endpoint(s)
+Info:          + represents [1,3) endpoint(s)
+Info: [  7399,  10997) |**+
+Info: [ 10997,  14595) |+
+Info: [ 14595,  18193) | 
+Info: [ 18193,  21791) |+
+Info: [ 21791,  25389) |*****************************+
+Info: [ 25389,  28987) |*+
+Info: [ 28987,  32585) |************************+
+Info: [ 32585,  36183) |+
+Info: [ 36183,  39781) |+
+Info: [ 39781,  43379) | 
+Info: [ 43379,  46977) | 
+Info: [ 46977,  50575) | 
+Info: [ 50575,  54173) |*******************+
+Info: [ 54173,  57771) | 
+Info: [ 57771,  61369) |+
+Info: [ 61369,  64967) |*************************+
+Info: [ 64967,  68565) |*******************************************************+
+Info: [ 68565,  72163) |************************************************************ 
+Info: [ 72163,  75761) |*******************************+
+Info: [ 75761,  79359) |************************************************+
+
+Info: Program finished normally.
